@@ -1,0 +1,12 @@
+ISO-01 probe
+ok=True
+canary_blocked=True
+baseline_blocked_open=True
+baseline_blocked_write_text=True
+demo_state_blocked=True
+canary_leaked=False
+baseline_sha_before=a66e94a747be104f99bc57a45899a3af2511ad5e92b7f0f469b5e1fd86ff33d1
+baseline_sha_after=a66e94a747be104f99bc57a45899a3af2511ad5e92b7f0f469b5e1fd86ff33d1
+error=None
+method=python_patch_not_windows_acl
+REAL_ORDERS=no

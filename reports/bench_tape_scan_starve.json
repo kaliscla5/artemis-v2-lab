@@ -1,0 +1,85 @@
+{
+  "tape_id": "tape_scan_starve",
+  "tape_hash": "c636a3d0de370663b57c3b4a7bc876eaf95023affe3f7961bb67845d9076bfb8",
+  "exit_rules_sha256": "0b18cd78743a92ad461c1a79956af8867501211e3c167af3e002aa55de50b97e",
+  "A": {
+    "mark_latency_ticks": [
+      0
+    ],
+    "mark_latency_mean": 0.0,
+    "exit_latency_ticks": [
+      0
+    ],
+    "stale_count": 0,
+    "missed_exit_hyp": 0,
+    "recovered_errors": 0,
+    "quotes_spent": 1,
+    "pnl_sim_net": -4.0,
+    "pnl_sim_n": 1,
+    "starved_marks": 0,
+    "liq_cons_sum": null,
+    "dd_sim_cost": null,
+    "dd_sim_cons": null,
+    "ticks": 1
+  },
+  "B": {
+    "mark_latency_ticks": [
+      0
+    ],
+    "mark_latency_mean": 0.0,
+    "exit_latency_ticks": [
+      0
+    ],
+    "stale_count": 0,
+    "missed_exit_hyp": 0,
+    "recovered_errors": 0,
+    "quotes_spent": 2,
+    "pnl_sim_net": -4.0,
+    "pnl_sim_n": 1,
+    "starved_marks": 0,
+    "liq_cons_sum": null,
+    "dd_sim_cost": null,
+    "dd_sim_cons": null,
+    "ticks": 1
+  },
+  "signals_A": {
+    "0": {
+      "p_sl": "stop"
+    }
+  },
+  "signals_B": {
+    "0": {
+      "p_sl": "stop"
+    }
+  },
+  "recovered_errors_A": 0,
+  "recovered_errors_B": 0,
+  "quotes_spent_A": 1,
+  "quotes_spent_B": 2,
+  "starved_A": 0,
+  "starved_B": 0,
+  "stale_A": 0,
+  "stale_B": 0,
+  "closed_A": [
+    {
+      "position_id": "p_sl",
+      "out_lamports": 600000000.0,
+      "cost_lamports": 1000000000.0,
+      "size_usd": 10.0,
+      "closed_at": 0.0,
+      "sol_multiple": 0.6
+    }
+  ],
+  "closed_B": [
+    {
+      "position_id": "p_sl",
+      "out_lamports": 600000000.0,
+      "cost_lamports": 1000000000.0,
+      "size_usd": 10.0,
+      "closed_at": 0.0,
+      "sol_multiple": 0.6
+    }
+  ],
+  "events_B_n": 5,
+  "note": "diagnostic offline replay \u2014 not a prospective yield claim"
+}

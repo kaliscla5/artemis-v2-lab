@@ -1,0 +1,32 @@
+{
+  "n": 30,
+  "n_mints": 30,
+  "mean_pnl": -1.7521936896433334,
+  "median_pnl": -3.562833686,
+  "p10": -9.99999993,
+  "p90": 10.033961744,
+  "win_rate": 0.43333333333333335,
+  "extreme_loss_rate": 0.4,
+  "mean_fee": null,
+  "kind_mix": {
+    "confirmed": 30
+  },
+  "claim_allowed": false,
+  "notes": [
+    "offline_estimate_only",
+    "not_a_financial_edge_claim",
+    "hit_rate_alone_is_not_edge"
+  ],
+  "components": {
+    "P_win": "empirical win rate on confirmed",
+    "E_gain_win": "mean pnl | pnl>0",
+    "P_loss": "1 - P_win - P_extreme_approx",
+    "E_loss": "mean pnl | pnl<=0",
+    "P_total_loss": "extreme_loss_rate proxy",
+    "E_fees": "mean fee if logged",
+    "E_slip": "unavailable unless logged",
+    "E_impact": "midhold impact distribution \u2014 separate",
+    "P_unsellable": "midhold no_exit_route mint rate",
+    "channel": "confirmed\u2260proxy\u2260theoretical\u2260simulated"
+  }
+}

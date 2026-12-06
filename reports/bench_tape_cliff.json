@@ -1,0 +1,91 @@
+{
+  "tape_id": "tape_cliff",
+  "tape_hash": "4dc5a8627f2a98e19862f9329a842b8a373f9cc4b9a8d2fa425b976048f09d1d",
+  "exit_rules_sha256": "0b18cd78743a92ad461c1a79956af8867501211e3c167af3e002aa55de50b97e",
+  "A": {
+    "mark_latency_ticks": [
+      0
+    ],
+    "mark_latency_mean": 0.0,
+    "exit_latency_ticks": [
+      0
+    ],
+    "stale_count": 0,
+    "missed_exit_hyp": 0,
+    "recovered_errors": 0,
+    "quotes_spent": 2,
+    "pnl_sim_net": -9.1,
+    "pnl_sim_n": 1,
+    "starved_marks": 0,
+    "liq_cons_sum": null,
+    "dd_sim_cost": null,
+    "dd_sim_cons": null,
+    "ticks": 2
+  },
+  "B": {
+    "mark_latency_ticks": [
+      0
+    ],
+    "mark_latency_mean": 0.0,
+    "exit_latency_ticks": [
+      0
+    ],
+    "stale_count": 0,
+    "missed_exit_hyp": 0,
+    "recovered_errors": 0,
+    "quotes_spent": 2,
+    "pnl_sim_net": -9.1,
+    "pnl_sim_n": 1,
+    "starved_marks": 0,
+    "liq_cons_sum": null,
+    "dd_sim_cost": null,
+    "dd_sim_cons": null,
+    "ticks": 2
+  },
+  "signals_A": {
+    "0": {
+      "cliff": null
+    },
+    "1": {
+      "cliff": "stop"
+    }
+  },
+  "signals_B": {
+    "0": {
+      "cliff": null
+    },
+    "1": {
+      "cliff": "stop"
+    }
+  },
+  "recovered_errors_A": 0,
+  "recovered_errors_B": 0,
+  "quotes_spent_A": 2,
+  "quotes_spent_B": 2,
+  "starved_A": 0,
+  "starved_B": 0,
+  "stale_A": 0,
+  "stale_B": 0,
+  "closed_A": [
+    {
+      "position_id": "cliff",
+      "out_lamports": 90000000.0,
+      "cost_lamports": 1000000000.0,
+      "size_usd": 10.0,
+      "closed_at": 1.0,
+      "sol_multiple": 0.09
+    }
+  ],
+  "closed_B": [
+    {
+      "position_id": "cliff",
+      "out_lamports": 90000000.0,
+      "cost_lamports": 1000000000.0,
+      "size_usd": 10.0,
+      "closed_at": 1.0,
+      "sol_multiple": 0.09
+    }
+  ],
+  "events_B_n": 6,
+  "note": "diagnostic offline replay \u2014 not a prospective yield claim"
+}

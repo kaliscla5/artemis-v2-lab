@@ -1,0 +1,73 @@
+{
+  "tape_id": "tape_429_then_rug",
+  "tape_hash": "584c7424204b6cf6815d23e51b0091c36f79f40a7ebb995bbc58375b9f3c7a72",
+  "exit_rules_sha256": "0b18cd78743a92ad461c1a79956af8867501211e3c167af3e002aa55de50b97e",
+  "A": {
+    "mark_latency_ticks": [],
+    "mark_latency_mean": null,
+    "exit_latency_ticks": [],
+    "stale_count": 0,
+    "missed_exit_hyp": 0,
+    "recovered_errors": 0,
+    "quotes_spent": 3,
+    "pnl_sim_net": null,
+    "pnl_sim_n": 0,
+    "starved_marks": 0,
+    "liq_cons_sum": null,
+    "dd_sim_cost": null,
+    "dd_sim_cons": null,
+    "ticks": 3
+  },
+  "B": {
+    "mark_latency_ticks": [
+      2
+    ],
+    "mark_latency_mean": 2.0,
+    "exit_latency_ticks": [],
+    "stale_count": 0,
+    "missed_exit_hyp": 0,
+    "recovered_errors": 0,
+    "quotes_spent": 3,
+    "pnl_sim_net": null,
+    "pnl_sim_n": 0,
+    "starved_marks": 0,
+    "liq_cons_sum": null,
+    "dd_sim_cost": null,
+    "dd_sim_cons": null,
+    "ticks": 3
+  },
+  "signals_A": {
+    "0": {
+      "rug": null
+    },
+    "1": {
+      "rug": null
+    },
+    "2": {
+      "rug": "midhold_unsellable"
+    }
+  },
+  "signals_B": {
+    "0": {
+      "rug": null
+    },
+    "1": {
+      "rug": null
+    },
+    "2": {
+      "rug": "midhold_unsellable"
+    }
+  },
+  "recovered_errors_A": 0,
+  "recovered_errors_B": 0,
+  "quotes_spent_A": 3,
+  "quotes_spent_B": 3,
+  "starved_A": 0,
+  "starved_B": 0,
+  "stale_A": 0,
+  "stale_B": 0,
+  "closed_A": [],
+  "closed_B": [],
+  "events_B_n": 9,
+  "note": "diagnostic offline replay \u2014 not a prospective yield claim"
+}

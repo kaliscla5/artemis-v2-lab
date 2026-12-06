@@ -1,0 +1,17 @@
+{
+  "n": 400,
+  "n_unique_mints": 6,
+  "impact_definition": "impact_field_coverage = fraction of midhold rows with any impact field present; NOT mean(priceImpactPct).",
+  "impact_field_coverage": 1.0,
+  "impact_pct_n": 400,
+  "impact_pct_mean": 0.011202,
+  "impact_pct_p50": 0.006752,
+  "unsellable_risk_rate": 0.005,
+  "quote_status_counts": {
+    "ok": 400
+  },
+  "sellable_frac_missing_rate": 0.0,
+  "sol_m_missing_rate": 0.0,
+  "degradation_step_events": 0,
+  "note": "hold-time observations only; never entry features for the same buy"
+}

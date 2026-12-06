@@ -1,0 +1,132 @@
+{
+  "created_at": "2026-11-25T22:35:34.824317+00:00",
+  "REAL_ORDERS": "no",
+  "training_enabled": false,
+  "promotion": false,
+  "models": [
+    {
+      "model_id": "A-COMBO",
+      "family": "v1_ops",
+      "role": "champion_ops",
+      "trained": false,
+      "artifact_sha256": null,
+      "features": [],
+      "target": null,
+      "status": "frozen_ops",
+      "edge_claim": false,
+      "notes": [
+        "V1 combo intouchable",
+        "not a LAB model"
+      ]
+    },
+    {
+      "model_id": "B-RAND",
+      "family": "random",
+      "role": "baseline",
+      "trained": false,
+      "artifact_sha256": null,
+      "features": [],
+      "target": null,
+      "status": "registered",
+      "edge_claim": false,
+      "notes": [
+        "uniform under V1 constraints"
+      ]
+    },
+    {
+      "model_id": "C-RULE-LIQ",
+      "family": "rules",
+      "role": "rules",
+      "trained": false,
+      "artifact_sha256": null,
+      "features": [
+        "midhold.quote_status",
+        "impact_pct"
+      ],
+      "target": "no_exit_route",
+      "status": "registered",
+      "edge_claim": false,
+      "notes": [
+        "deterministic stub"
+      ]
+    },
+    {
+      "model_id": "C-RULE-ENR",
+      "family": "rules",
+      "role": "rules",
+      "trained": false,
+      "artifact_sha256": null,
+      "features": [
+        "confirmed_pnl",
+        "size_usd"
+      ],
+      "target": "extreme_loss",
+      "status": "REJECTED",
+      "edge_claim": false,
+      "notes": [
+        "REJECTED: lit l'outcome (extreme_loss label on closed)",
+        "not a pre-entry predictive rule",
+        "deterministic stub retained for autopsy only"
+      ]
+    },
+    {
+      "model_id": "D-LIQ-1",
+      "family": "logistic_or_rules",
+      "role": "challenger",
+      "trained": false,
+      "artifact_sha256": null,
+      "features": [],
+      "target": "no_exit_route|extreme_loss",
+      "status": "candidate_untrained",
+      "edge_claim": false,
+      "notes": [
+        "blocked: need holdout + embargo + GO train"
+      ]
+    },
+    {
+      "model_id": "D-ENR-1",
+      "family": "regularized",
+      "role": "challenger",
+      "trained": false,
+      "artifact_sha256": null,
+      "features": [],
+      "target": "confirmed_pnl_distribution",
+      "status": "candidate_untrained",
+      "edge_claim": false,
+      "notes": [
+        "n_closed small",
+        "no claim"
+      ]
+    },
+    {
+      "model_id": "D-REG-1",
+      "family": "descriptive",
+      "role": "challenger",
+      "trained": false,
+      "artifact_sha256": null,
+      "features": [],
+      "target": null,
+      "status": "descriptive_only",
+      "edge_claim": false,
+      "notes": [
+        "not a dollar model"
+      ]
+    },
+    {
+      "model_id": "D-RANK-ML",
+      "family": "boosting",
+      "role": "challenger",
+      "trained": false,
+      "artifact_sha256": null,
+      "features": [],
+      "target": null,
+      "status": "deprioritized",
+      "edge_claim": false,
+      "notes": [
+        "Y74 negative",
+        "paper_p missing on events"
+      ]
+    }
+  ],
+  "n_trained": 0
+}

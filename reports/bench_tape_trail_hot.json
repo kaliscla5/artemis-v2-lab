@@ -1,0 +1,85 @@
+{
+  "tape_id": "tape_trail_hot",
+  "tape_hash": "09024c6c2195adc9e5aaa1bec5856540bb77325f76232eed231e7bada55e6122",
+  "exit_rules_sha256": "0b18cd78743a92ad461c1a79956af8867501211e3c167af3e002aa55de50b97e",
+  "A": {
+    "mark_latency_ticks": [
+      0
+    ],
+    "mark_latency_mean": 0.0,
+    "exit_latency_ticks": [
+      0
+    ],
+    "stale_count": 0,
+    "missed_exit_hyp": 0,
+    "recovered_errors": 0,
+    "quotes_spent": 1,
+    "pnl_sim_net": 0.5,
+    "pnl_sim_n": 1,
+    "starved_marks": 0,
+    "liq_cons_sum": null,
+    "dd_sim_cost": null,
+    "dd_sim_cons": null,
+    "ticks": 1
+  },
+  "B": {
+    "mark_latency_ticks": [
+      0
+    ],
+    "mark_latency_mean": 0.0,
+    "exit_latency_ticks": [
+      0
+    ],
+    "stale_count": 0,
+    "missed_exit_hyp": 0,
+    "recovered_errors": 0,
+    "quotes_spent": 1,
+    "pnl_sim_net": 0.5,
+    "pnl_sim_n": 1,
+    "starved_marks": 0,
+    "liq_cons_sum": null,
+    "dd_sim_cost": null,
+    "dd_sim_cons": null,
+    "ticks": 1
+  },
+  "signals_A": {
+    "0": {
+      "trail": "repli"
+    }
+  },
+  "signals_B": {
+    "0": {
+      "trail": "repli"
+    }
+  },
+  "recovered_errors_A": 0,
+  "recovered_errors_B": 0,
+  "quotes_spent_A": 1,
+  "quotes_spent_B": 1,
+  "starved_A": 0,
+  "starved_B": 0,
+  "stale_A": 0,
+  "stale_B": 0,
+  "closed_A": [
+    {
+      "position_id": "trail",
+      "out_lamports": 1050000000.0,
+      "cost_lamports": 1000000000.0,
+      "size_usd": 10.0,
+      "closed_at": 0.0,
+      "sol_multiple": 1.05
+    }
+  ],
+  "closed_B": [
+    {
+      "position_id": "trail",
+      "out_lamports": 1050000000.0,
+      "cost_lamports": 1000000000.0,
+      "size_usd": 10.0,
+      "closed_at": 0.0,
+      "sol_multiple": 1.05
+    }
+  ],
+  "events_B_n": 4,
+  "note": "diagnostic offline replay \u2014 not a prospective yield claim"
+}

@@ -1,0 +1,12 @@
+baseline_sha_before=a66e94a747be104f99bc57a45899a3af2511ad5e92b7f0f469b5e1fd86ff33d1
+baseline_sha_after=a66e94a747be104f99bc57a45899a3af2511ad5e92b7f0f469b5e1fd86ff33d1
+baseline_unchanged=True
+paper_pid=9396
+paper_alive=True
+v21_tests=28
+v21_ok=True
+v22_tests=30
+v22_ok=True
+REAL_ORDERS=no
+phase9=forbidden
+wired_to_baseline=no

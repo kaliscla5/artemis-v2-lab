@@ -1,0 +1,17 @@
+{
+  "sol_usd": 465.53,
+  "sol_lamports": 6680983209,
+  "kill_peak_equity_usd": 524.75,
+  "kill_peak_cons_usd": 524.75,
+  "positions": [
+    {
+      "position_id": "p1",
+      "symbol": "SYNTH",
+      "mint": "MintSynth1111111111111111111111111111111",
+      "size_usd": 10.0,
+      "cost_lamports": 1000000000,
+      "token_amount_raw": 1000
+    }
+  ],
+  "closed": []
+}

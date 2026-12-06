@@ -1,0 +1,173 @@
+{
+  "era_id": "lab_snapshot_v23",
+  "snapshot": "E:\\art\u00e9mis\\artemis-v2-lab\\fixtures\\data\\snapshot",
+  "memory": {
+    "n_opportunities": 198,
+    "n_refused": 80,
+    "n_accepted": 80,
+    "n_detected_only": 38,
+    "n_unique_mints": 124,
+    "n_with_exec_label": 58,
+    "n_with_theoretical": 0,
+    "quality": {
+      "n_in": 400,
+      "n_ok": 400,
+      "n_dup": 0,
+      "n_quarantine": 0,
+      "missing_rates": {
+        "liquidity_usd": 0.3775,
+        "price_usd": 0.3775,
+        "m5_buys": 0.3775,
+        "m5_sells": 0.3775,
+        "m5_volume_usd": 0.3775,
+        "age_seconds": 0.4,
+        "score": 0.4,
+        "holder_share": 1.0
+      }
+    },
+    "era_id": "lab_snapshot_v23",
+    "feature_set_version": "v2.3.0-lab"
+  },
+  "feature_rows": 198,
+  "split_counts": {
+    "train": 118,
+    "val": 40,
+    "test": 40
+  },
+  "missing_rates_entry": {
+    "age_seconds": 0.0,
+    "liquidity_usd": 0.0,
+    "price_usd": 0.0,
+    "m5_volume_usd": 0.0,
+    "m5_buys": 0.0,
+    "m5_sells": 0.0,
+    "buy_sell_ratio": 0.0,
+    "m5_change_pct": 0.0,
+    "score": 0.0,
+    "m1_volume_usd": 1.0,
+    "lar": 0.0,
+    "sell_share": 0.0,
+    "paper_p": 1.0
+  },
+  "exploitable_entry_variables": [
+    "age_seconds",
+    "liquidity_usd",
+    "price_usd",
+    "m5_volume_usd",
+    "m5_buys",
+    "m5_sells",
+    "buy_sell_ratio",
+    "m5_change_pct",
+    "score",
+    "lar",
+    "sell_share"
+  ],
+  "n_exploitable_entry_variables": 11,
+  "label_kinds_closed": {
+    "confirmed": 29,
+    "proxy": 0,
+    "unsellable": 0,
+    "unknown": 0
+  },
+  "liquidity": {
+    "n": 400,
+    "n_unique_mints": 6,
+    "impact_definition": "impact_field_coverage = fraction of midhold rows with any impact field present; NOT mean(priceImpactPct).",
+    "impact_field_coverage": 1.0,
+    "impact_pct_n": 400,
+    "impact_pct_mean": 0.011202,
+    "impact_pct_p50": 0.006752,
+    "unsellable_risk_rate": 0.005,
+    "quote_status_counts": {
+      "ok": 400
+    },
+    "sellable_frac_missing_rate": 0.0,
+    "sol_m_missing_rate": 0.0,
+    "degradation_step_events": 0,
+    "note": "hold-time observations only; never entry features for the same buy"
+  },
+  "regime_summary": {
+    "n_events": 400,
+    "n_buckets": 17,
+    "biases": [
+      "coverage depends on Gecko page1 / cooldown / DEMO_OBS_FOLLOWUPS",
+      "http_429 under-counted if not stamped on event rows",
+      "unsellable_close is a sol_m<=0.05 proxy \u2014 not a confirmed route death",
+      "NOT a live trading filter"
+    ],
+    "operational_filter": false
+  },
+  "combo_meta_n": 9,
+  "combo_mean_sol_m": 0.8543,
+  "y_windows_reused_not_independent_holdout": [
+    "paper_antipump_pool_Y1_Y56",
+    "path_marks_120_180",
+    "live_fresh_closed_post_20261121",
+    "combo_v1_post_wired_at"
+  ],
+  "leak_risks": [
+    "followup labels are counterfactual \u2014 must not enter features",
+    "midhold after buy must not predict that buy",
+    "Y1\u2013Y81 windows reused = development only, not sealed holdout",
+    "embargo_hours still null in APPROVALS \u2014 LEAK_UNCHECKED if required=False"
+  ],
+  "capabilities": {
+    "rug_prediction": {
+      "raw": 400,
+      "unique": 6,
+      "usable": 80,
+      "labels": 6,
+      "missing": 0.0,
+      "feas": "B",
+      "note": "proxy via sol_m/sellable; Y81 on-chain rejected"
+    },
+    "momentum_prediction": {
+      "raw": 80,
+      "unique": 31,
+      "usable": 198,
+      "labels": 0,
+      "missing": 0.0,
+      "feas": "A/B",
+      "note": "paper labels theoretical; exec n small"
+    },
+    "opportunity_ranking": {
+      "raw": 198,
+      "unique": 124,
+      "usable": 0,
+      "labels": 58,
+      "missing": 1.0,
+      "feas": "C",
+      "note": "Y74 ranking live rejected; underpowered"
+    },
+    "expected_net_return": {
+      "raw": 29,
+      "unique": 29,
+      "usable": 29,
+      "labels": 29,
+      "missing": null,
+      "feas": "B",
+      "note": "confirmed requires out_lamports"
+    },
+    "exit_liquidity_prediction": {
+      "raw": 400,
+      "unique": 6,
+      "usable": 0,
+      "labels": 2,
+      "missing": 0.0,
+      "feas": "A",
+      "note": "hold-time only; impact_field_coverage\u2260mean impact"
+    },
+    "market_regime_detection": {
+      "raw": 400,
+      "unique": 17,
+      "usable": 17,
+      "labels": null,
+      "missing": null,
+      "feas": "A",
+      "note": "descriptive only; not a filter"
+    }
+  },
+  "trained_models": 0,
+  "phase9": "forbidden",
+  "REAL_ORDERS": "no"
+}

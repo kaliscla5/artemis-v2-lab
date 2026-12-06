@@ -1,0 +1,58 @@
+{
+  "ok": true,
+  "REAL_ORDERS": "no",
+  "ISO_02": "unresolved",
+  "probe_ok": true,
+  "baseline_sha": "a66e94a747be104f99bc57a45899a3af2511ad5e92b7f0f469b5e1fd86ff33d1",
+  "corpus_dir": "E:\\art\u00e9mis\\artemis-v2-lab\\fixtures\\data\\full_20261125",
+  "availability": {
+    "obs_n": 25316,
+    "mid_n": 20351,
+    "mid_mints": 67,
+    "closed_n": 30,
+    "paper_p_absent_on_events": true,
+    "m1_null": true
+  },
+  "p1": {
+    "closed": {
+      "n_rows": 30,
+      "n_mints": 30,
+      "extreme_loss": 12,
+      "not_extreme": 18,
+      "unknown": 0,
+      "threshold_frac": -0.8,
+      "independent_n_note": "use n_mints for dependence-aware inference"
+    },
+    "midhold_sample": {
+      "n_rows": 5000,
+      "n_mints": 28,
+      "no_exit_route_rows": 55,
+      "ok_rows": 4920,
+      "unknown_rows": 25,
+      "n_mints_with_no_exit": 9,
+      "note": "rows are dependent within mint"
+    }
+  },
+  "enr_n": 30,
+  "enr_claim_allowed": false,
+  "shadow": {
+    "midhold": {
+      "path": "E:\\art\u00e9mis\\artemis-v2-lab\\reports\\shadow_predictions.jsonl",
+      "n_written": 30,
+      "channel": "midhold",
+      "trained": false,
+      "wired_to_paper": false
+    },
+    "closed": {
+      "path": "E:\\art\u00e9mis\\artemis-v2-lab\\reports\\shadow_predictions.jsonl",
+      "n_written": 30,
+      "channel": "closed",
+      "trained": false,
+      "wired_to_paper": false
+    }
+  },
+  "registry_n": 8,
+  "registry_trained": 0,
+  "training": false,
+  "phase9": "forbidden"
+}

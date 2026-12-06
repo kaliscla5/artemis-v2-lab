@@ -1,0 +1,20 @@
+{
+  "closed": {
+    "n_rows": 30,
+    "n_mints": 30,
+    "extreme_loss": 12,
+    "not_extreme": 18,
+    "unknown": 0,
+    "threshold_frac": -0.8,
+    "independent_n_note": "use n_mints for dependence-aware inference"
+  },
+  "midhold_sample": {
+    "n_rows": 5000,
+    "n_mints": 28,
+    "no_exit_route_rows": 55,
+    "ok_rows": 4920,
+    "unknown_rows": 25,
+    "n_mints_with_no_exit": 9,
+    "note": "rows are dependent within mint"
+  }
+}

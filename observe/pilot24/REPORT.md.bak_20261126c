@@ -1,0 +1,8 @@
+# Pilote observation 24 h
+- stopped: cap
+- quotes: 1212 / 1212
+- labeled: 641
+- label_15: {'collapse': 0, 'survivor': 168, 'unpriced': 473}
+- label_60: {'collapse': 0, 'survivor': 0, 'unpriced': 641}
+- edge_claim: false
+- REAL_ORDERS: no

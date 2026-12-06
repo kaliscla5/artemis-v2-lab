@@ -1,0 +1,22 @@
+{
+  "id": "tape_cliff",
+  "ticks": 2,
+  "tick_sec": 1.0,
+  "budget": {"MARK": 8, "SCAN": 1, "OBS": 0},
+  "positions": [
+    {
+      "position_id": "cliff",
+      "size_usd": 10,
+      "cost_lamports": 1000000000,
+      "balance": 1000,
+      "opened_at": 0,
+      "peak_multiple": 1.0
+    }
+  ],
+  "marks": {
+    "cliff": [
+      {"tick": 0, "http_status": 200, "sol_m": 1.2, "out_lamports": 1200000000, "amount_quoted": 1000, "balance": 1000},
+      {"tick": 1, "http_status": 200, "sol_m": 0.09, "out_lamports": 90000000, "amount_quoted": 1000, "balance": 1000}
+    ]
+  }
+}

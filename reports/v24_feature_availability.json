@@ -1,0 +1,42 @@
+{
+  "corpus_dir": "E:\\art\u00e9mis\\artemis-v2-lab\\fixtures\\data\\full_20261125",
+  "REAL_ORDERS": "no",
+  "training": false,
+  "obs_events": {
+    "path": "E:\\art\u00e9mis\\artemis-v2-lab\\fixtures\\data\\full_20261125\\obs_events.jsonl",
+    "n_rows": 25316,
+    "n_mints": 4246,
+    "by_event": {
+      "detect": 7467,
+      "refuse": 4125,
+      "followup": 13462,
+      "close": 124,
+      "buy": 138
+    },
+    "paper_p_or_p_non_null": 0,
+    "m1_volume_usd_key_present": 18505,
+    "m1_volume_usd_non_null": 0,
+    "paper_p_available_on_events": false,
+    "m1_volume_usable": false
+  },
+  "midhold": {
+    "path": "E:\\art\u00e9mis\\artemis-v2-lab\\fixtures\\data\\full_20261125\\jupiter_midhold_marks.jsonl",
+    "n_rows": 20351,
+    "n_mints": 67,
+    "impact_field_present": 19593,
+    "impact_field_coverage": 0.9627536730381799,
+    "note": "n_rows != independent samples; cluster by mint"
+  },
+  "closed": {
+    "path": "E:\\art\u00e9mis\\artemis-v2-lab\\fixtures\\data\\full_20261125\\demo_closed_full.json",
+    "n_closed": 30,
+    "demo_edge_p_present": 30,
+    "confirmed_fill_fields": 30,
+    "paper_p_source": "closed.demo_edge.p (accepted only)"
+  },
+  "diagnoses": {
+    "paper_p_absent_on_events": true,
+    "m1_volume_usd_null": true,
+    "impact_usable_on_midhold": true
+  }
+}

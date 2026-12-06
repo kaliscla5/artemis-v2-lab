@@ -1,0 +1,21 @@
+{
+  "id": "tape_trail_hot",
+  "ticks": 1,
+  "tick_sec": 1.0,
+  "budget": {"MARK": 8, "SCAN": 1, "OBS": 0},
+  "positions": [
+    {
+      "position_id": "trail",
+      "size_usd": 10,
+      "cost_lamports": 1000000000,
+      "balance": 1000,
+      "opened_at": 0,
+      "peak_multiple": 1.40
+    }
+  ],
+  "marks": {
+    "trail": [
+      {"tick": 0, "http_status": 200, "sol_m": 1.05, "out_lamports": 1050000000, "amount_quoted": 1000, "balance": 1000}
+    ]
+  }
+}

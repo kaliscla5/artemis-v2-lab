@@ -1,0 +1,27 @@
+{
+  "n_opportunities": 198,
+  "n_refused": 80,
+  "n_accepted": 80,
+  "n_detected_only": 38,
+  "n_unique_mints": 124,
+  "n_with_exec_label": 58,
+  "n_with_theoretical": 0,
+  "quality": {
+    "n_in": 400,
+    "n_ok": 400,
+    "n_dup": 0,
+    "n_quarantine": 0,
+    "missing_rates": {
+      "liquidity_usd": 0.3775,
+      "price_usd": 0.3775,
+      "m5_buys": 0.3775,
+      "m5_sells": 0.3775,
+      "m5_volume_usd": 0.3775,
+      "age_seconds": 0.4,
+      "score": 0.4,
+      "holder_share": 1.0
+    }
+  },
+  "era_id": "lab_snapshot_v23",
+  "feature_set_version": "v2.3.0-lab"
+}

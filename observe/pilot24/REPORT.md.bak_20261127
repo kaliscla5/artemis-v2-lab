@@ -1,0 +1,9 @@
+# Pilote observation 24 h
+- stopped: http_429
+- quotes: 134 / 1212
+- quotes_per_hour: 50.5
+- labeled: 45
+- label_15: {'collapse': 0, 'survivor': 32, 'unpriced': 13}
+- label_60: {'collapse': 0, 'survivor': 31, 'unpriced': 14}
+- edge_claim: false
+- REAL_ORDERS: no

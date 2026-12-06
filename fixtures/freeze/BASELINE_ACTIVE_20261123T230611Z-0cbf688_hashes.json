@@ -1,0 +1,1130 @@
+{
+  "complete": true,
+  "contract": "FreezeHash-v1",
+  "entries": [
+    {
+      "flags": [],
+      "path": ".gitignore",
+      "sha256": "d849ed87a29773faa4b344a4a5ce06fe97a8116afc90c203ba34b31e54328f5b"
+    },
+    {
+      "flags": [],
+      "path": "AUDIT_PLAN.md",
+      "sha256": "e1ca413a73e91c248999eeb81639044d6607a1f108956b1892fdcfced22a18f8"
+    },
+    {
+      "flags": [],
+      "path": "LISEZMOI.txt",
+      "sha256": "a93a2ddf1228b429658d89c9406ba6931228f8b62a9f25ddd3db0a8a3d592edc"
+    },
+    {
+      "flags": [],
+      "path": "README-memecoin-pc.md",
+      "sha256": "ec30b4de21d97f2f4bc52394f0076028568a633cc0575b01bb6103fba4cb8c63"
+    },
+    {
+      "flags": [],
+      "path": "_audit_ai_data_yield.py",
+      "sha256": "ca6d418711c7e0f9fea08b33e67b53717f69fbba1828839ce8d923ee981fd071"
+    },
+    {
+      "flags": [],
+      "path": "_audit_followups_p0.py",
+      "sha256": "aeeaf1cfb32cf7cec89cb7040676d8ed635b61f0cf5e8a065650334433bdc80b"
+    },
+    {
+      "flags": [],
+      "path": "_audit_post_p0.py",
+      "sha256": "72c2b1a9da30e973f9d27d4a3054d4c0a96e53ce95b7829aa4c92c6d435a3654"
+    },
+    {
+      "flags": [],
+      "path": "_feasibility_audit.py",
+      "sha256": "d9883686321e3df51f18290aae2804b2132fcd8f1cbf770816da11b2da14876e"
+    },
+    {
+      "flags": [],
+      "path": "_finalize_stabilization_report.py",
+      "sha256": "5215811b58ef5ef9b559f93f174705b9290943486c97dce7290d52a344e348fd"
+    },
+    {
+      "flags": [],
+      "path": "_test_dashboard_display.py",
+      "sha256": "088f52118bb78440ff48f72cddabe51769b301c7dfb3552d82ee1a108bf70e98"
+    },
+    {
+      "flags": [],
+      "path": "_validate_followups_p0.py",
+      "sha256": "73870e8467a46f053d64a0521eb8695bc6697ecd11e6e9998c13f90e05746fbe"
+    },
+    {
+      "flags": [],
+      "path": "_validate_horizons_p0.py",
+      "sha256": "8fd84fe5c8c45eb346e61f9facf1d5399f068057e77b7f2f8e7cdd3a6e4ce62e"
+    },
+    {
+      "flags": [],
+      "path": "_validate_p0_deep.py",
+      "sha256": "0fa5431ebc1447f41151d423d59f1a86683eaa645dff655e2c9e74dd679578ed"
+    },
+    {
+      "flags": [],
+      "path": "_validate_p0_persistence.py",
+      "sha256": "62ef165ae7a5d1c4fb217b6794ca567393b67dd6f476522afb82ed591782ed79"
+    },
+    {
+      "flags": [],
+      "path": "_validate_security.py",
+      "sha256": "a0fe3b5619edeb2d087d4308beb01896367eb52ed0298a77b503e9c7d8701deb"
+    },
+    {
+      "flags": [],
+      "path": "_validate_stabilization_p0.py",
+      "sha256": "494b9909049082f3f3a8b723783512e310b10e0f37dee1f84ad1682e38b3d0ac"
+    },
+    {
+      "flags": [],
+      "path": "analyze_entry_stats.py",
+      "sha256": "c48b93b09f8a0eddcb6b4f79d25ce3fd81222c3e3422adda40a55825f19a5cdc"
+    },
+    {
+      "flags": [],
+      "path": "audit/__init__.py",
+      "sha256": "37a32f9e0c876facc492d71c38520d75c4f52272fc418fd2e6e682b3ed8422ef"
+    },
+    {
+      "flags": [],
+      "path": "audit/era.py",
+      "sha256": "ee4484a0d7a28506554dd0e169424effc32337f46afbb4941f0e61cf0cf49be2"
+    },
+    {
+      "flags": [],
+      "path": "audit/exp_inventory.py",
+      "sha256": "225d270eef6e4abb07ba959c8739e02723ea832f7abdb08510a7c44a2c5bb01d"
+    },
+    {
+      "flags": [],
+      "path": "audit/gates.py",
+      "sha256": "483e00a5060bbfe9c63ad5eae7b6f2479c26cadeac5f553c86c9e222f0c39dc2"
+    },
+    {
+      "flags": [],
+      "path": "audit/paper_vs_live.py",
+      "sha256": "72dd1f3e3cd99e98246544bc8b187545b5bb832c76c14c732c023c04206ec3f3"
+    },
+    {
+      "flags": [],
+      "path": "audit/pnl.py",
+      "sha256": "0429e24e66f9703c7711f313a1d965648c2c10e677d920dd010cbd1f892649e2"
+    },
+    {
+      "flags": [],
+      "path": "audit/pnl_label_exec.py",
+      "sha256": "382bb45eade44a7af12c9480f084640e86624a802a1f82fce7ef21eb189c1e86"
+    },
+    {
+      "flags": [],
+      "path": "audit/stats_leakage.py",
+      "sha256": "3977897fc624ee96dd0b58156f9a5578a481068ef22b24458127c015ddb6f14a"
+    },
+    {
+      "flags": [],
+      "path": "backtest.py",
+      "sha256": "f980fdf3ea87b995e732105c88141b01dac1597571396dc60be63c6e12a10fb3"
+    },
+    {
+      "flags": [],
+      "path": "evaluate_forward.py",
+      "sha256": "6a5fbb07323e3144adfb90143c29079334fa9236bc1d7d1194ad4edeb6672f82"
+    },
+    {
+      "flags": [],
+      "path": "gates/APPROVALS.md",
+      "sha256": "d0cb46fc04b9852fa91b300f785d735f3dc310350be047c308e438804ba92249"
+    },
+    {
+      "flags": [],
+      "path": "gates/gates.lock.json",
+      "sha256": "56f4cac1db2cd550a56a4e6500386a7e8d30af011bc8ffa63a3fea1a1da3e0b7"
+    },
+    {
+      "flags": [],
+      "path": "lancer-sur-pc.md",
+      "sha256": "5404971f91f9214e6ca57977fb310c4d72cd710111ab57398b650f7768a95176"
+    },
+    {
+      "flags": [],
+      "path": "logs/_exp_y13c_heat_sizing.py",
+      "sha256": "d461c0a0b7d1c14ac6c2b556182c2c8988de7f16dd4a7ca6403ad1154163b87a"
+    },
+    {
+      "flags": [],
+      "path": "logs/_exp_y24bis_mtm_y39path.py",
+      "sha256": "84f2c6b87ca131dff3e75ea83cd0b090b64f7466727cb331293ba2ba6232493b"
+    },
+    {
+      "flags": [],
+      "path": "logs/_exp_y37_m5max_live_errors.py",
+      "sha256": "2d89c6da1031c03c87b4f4d87a2ea0c4cde4e63dcaebe2949781d20f7402b9df"
+    },
+    {
+      "flags": [],
+      "path": "logs/_exp_y38_bsr_sizeup.py",
+      "sha256": "dde2d49b294ea667bfbd2281a7443ae149cabf5b1e9d6f9ba163ee7705c7e1be"
+    },
+    {
+      "flags": [],
+      "path": "logs/_exp_y39_cond_hardstop.py",
+      "sha256": "7e4b193763df763d5e7efa0da09b6c38358633a0eacf40290b060ce8ce47d6af"
+    },
+    {
+      "flags": [],
+      "path": "logs/_exp_y40_score_sellshare.py",
+      "sha256": "1a81c61a25cc874981c14d84220d48295786f176aba5a4a59756fac2cde07326"
+    },
+    {
+      "flags": [],
+      "path": "logs/_exp_y41_probe_and_test.py",
+      "sha256": "1e6316ac1df5e89feef8b4b6204dc087b26b7be109da3db74ba23ec39a9f58b0"
+    },
+    {
+      "flags": [],
+      "path": "logs/_exp_y42_900s_residual.py",
+      "sha256": "8d9d903185f858b2330c29ad7c8f27985439c84512702bccd2d6bb8da28e5531"
+    },
+    {
+      "flags": [],
+      "path": "logs/_exp_y43_deferred_fill_pnl.py",
+      "sha256": "df30effe694c1ca826e073185c0a7d0cf8bc716bb5ad964fbee0fbad0a20feb5"
+    },
+    {
+      "flags": [],
+      "path": "logs/_exp_y43_deferred_fill_postpath.py",
+      "sha256": "9491ecf53557c135677aeca88f7fa90ea0588e45b54d111c6c99ff29e6671c9b"
+    },
+    {
+      "flags": [],
+      "path": "logs/_exp_y43_path_max_skip_sensitivity.py",
+      "sha256": "2b6beeadd39798a866a0882947b5529d045edd7da9f1474d46f9f688b35b8b14"
+    },
+    {
+      "flags": [],
+      "path": "logs/_exp_y43_residual_path_confirm.py",
+      "sha256": "71445d233f0f4e383c2d8d4f4b9664a65b14c5de70c6a2b66e0621d0bb48eda3"
+    },
+    {
+      "flags": [],
+      "path": "logs/_exp_y44_isolated_probe.py",
+      "sha256": "15b97c175b2f7dee4ef52b847040534cfc2ca07c416f28ebb0681dc7ca4757dd"
+    },
+    {
+      "flags": [],
+      "path": "logs/_exp_y45_dual_realization.py",
+      "sha256": "15875a2500fc80d36fba6c71898e9efc083c3accecf2933c2c6a2bc4fdf704ac"
+    },
+    {
+      "flags": [],
+      "path": "logs/_exp_y46_residual_isolated.py",
+      "sha256": "feb820751f5cf1852491b0fd15c75cbaeff931fb70ac9a0bdbb2bf87172043ed"
+    },
+    {
+      "flags": [],
+      "path": "logs/_exp_y47_residual_t0.py",
+      "sha256": "d46014f588403d0bafca546e1648bc1f5308e0ebf243ad77aea36de212e0b218"
+    },
+    {
+      "flags": [],
+      "path": "logs/_exp_y48_under_y47.py",
+      "sha256": "77197a39272f965f9879beeb105c2b3b3b69a8bfe87338731d27b375f66be82d"
+    },
+    {
+      "flags": [],
+      "path": "logs/_exp_y49_under_y47.py",
+      "sha256": "ae4f8ef21f1a8ad796fbe562ad9dfd3469983f5a8366a3f0e26d3c6b41bb1ef6"
+    },
+    {
+      "flags": [],
+      "path": "logs/_exp_y50_hardstop_residual.py",
+      "sha256": "6cd3845605242ea178a9c44321b84c799b13204020b04a971ff5a15397e61bfe"
+    },
+    {
+      "flags": [],
+      "path": "logs/_exp_y51_heat_sizedown_y47.py",
+      "sha256": "7505ebb3590861e12577c87591c42778e283e78819ed7721c2aeea4bb6938788"
+    },
+    {
+      "flags": [],
+      "path": "logs/_exp_y52_antipump_residual.py",
+      "sha256": "c75834ecb46fb14b7cd52cdc093c8d63832447a09b192b6e1e5c6865f16cd652"
+    },
+    {
+      "flags": [],
+      "path": "logs/_exp_y53_lar_retune.py",
+      "sha256": "5662e7ffc3c02b02946fb4c66b1a663a94dff696aa5326284562f40ec2d6276d"
+    },
+    {
+      "flags": [],
+      "path": "logs/_exp_y54_dual_retune_lar4000.py",
+      "sha256": "305755e640c1bca2c727248872e44b58d2406cb2d6b0c010c3849232f9a669e3"
+    },
+    {
+      "flags": [],
+      "path": "logs/_exp_y56_stack_claim.py",
+      "sha256": "3ca3dd33e26a081178b5e7f801c8fe2c76c41ecd2ddaca079a1ad859d864fe98"
+    },
+    {
+      "flags": [],
+      "path": "logs/_exp_y57_expectancy_demo.py",
+      "sha256": "07775bad8f4e511ecdcc9d6f40c3c18b8ca57eda3967770ef4995e12e4bcbf30"
+    },
+    {
+      "flags": [],
+      "path": "logs/_exp_y58_residual_exit_rank.py",
+      "sha256": "69af26b1c15fe4a7b11d33e47bb03f69083f652ea64ec1e969ee6da54e067820"
+    },
+    {
+      "flags": [],
+      "path": "logs/_exp_y59_scorer_densify.py",
+      "sha256": "dea3727a77a73fe147ffd06e42f464c5d6495c21c7876aee7675154814337a51"
+    },
+    {
+      "flags": [],
+      "path": "logs/_exp_y60_exit_risk_sizing.py",
+      "sha256": "a6d63ce8ddadc426ae328f25483f15bab5c001e99330244108524bd3c092a3a7"
+    },
+    {
+      "flags": [],
+      "path": "logs/_exp_y61_orthogonal_flow_path_p.py",
+      "sha256": "c5e8c5693a7bc969a32c2f4bee16821009574d1419f6c0e3fb91d4c5d67a1f7a"
+    },
+    {
+      "flags": [],
+      "path": "logs/_exp_y62_fill_honest_residual.py",
+      "sha256": "49d06163ff5c6302b1b887cbc081c890441de2bded10746fd4845a3adaea021b"
+    },
+    {
+      "flags": [],
+      "path": "logs/_exp_y63_sellshare_gains_concurrent.py",
+      "sha256": "7b8739cc88f8a63028cdc9bd7204e1ddd8e6a87d42711dcfb30b934e2176c953"
+    },
+    {
+      "flags": [],
+      "path": "logs/_exp_y64_live_quiet_hilq.py",
+      "sha256": "b44866674cce1a171d40391b6d1259330d533a4a910d99e2fd944c90c00df173"
+    },
+    {
+      "flags": [],
+      "path": "logs/_exp_y65_quiet_force_early_scale.py",
+      "sha256": "22a5f8e81f6e952e9714049aa7aa19d3faf290a1d059eb0cef5fcda601456a07"
+    },
+    {
+      "flags": [],
+      "path": "logs/_exp_y66_antipump_robust_rank.py",
+      "sha256": "64b59371671035be1d3e1a579bcfdec069e6eece9eb9272f11e0f40c2bdfabd4"
+    },
+    {
+      "flags": [],
+      "path": "logs/_exp_y68_exit_stops.py",
+      "sha256": "80213a96fe6f9c4334f958b1568e818d38ecd54443b3d1ac1eec9c84edfc0eeb"
+    },
+    {
+      "flags": [],
+      "path": "logs/_exp_y71_jupiter_exitability.py",
+      "sha256": "719e80dee932488d2b18cb97e7ff83f1707dbf89e37c8f3552d508c43ec96e62"
+    },
+    {
+      "flags": [],
+      "path": "logs/_exp_y73_winner_tp_trail.py",
+      "sha256": "4cae507b0f15a7c3fff6f00fc77dd56a12278eecb2e97a0489b777adda367678"
+    },
+    {
+      "flags": [],
+      "path": "logs/_exp_y74_live_ranking_calib.py",
+      "sha256": "33a8f2109efb7028f11d4c4eecd15df3c6098c8f3b8616af53b113993f99b98b"
+    },
+    {
+      "flags": [],
+      "path": "logs/_exp_y75_adapter.py",
+      "sha256": "2e8475b6c71f09bb07fb6de8cd1d3f4a0abf0dc050338ce9b86bbafe46bc86bb"
+    },
+    {
+      "flags": [],
+      "path": "logs/_exp_y75_pshift_diag.py",
+      "sha256": "ea15030763e730920eb0ac649a8b96541c1ac5b1755d71adace9a52e87e314b2"
+    },
+    {
+      "flags": [],
+      "path": "logs/_exp_y76_residual_quiet.py",
+      "sha256": "c0b49ba62e984a0bf935987001fb70e5e9cc2f40da372a2d1e0e610aa2c93f5c"
+    },
+    {
+      "flags": [],
+      "path": "logs/_exp_y77_mean_stake_force_lo.py",
+      "sha256": "72a2288aadd76019f426dfcba5923f495bfe87a77b7e8adf1db2f7b75b27a476"
+    },
+    {
+      "flags": [],
+      "path": "logs/_exp_y78_feat_snapshot_gates.py",
+      "sha256": "211242d5e7acacf5f317143ad3ecbd053b98171d7863ebbb2a731e8d75e9b887"
+    },
+    {
+      "flags": [],
+      "path": "logs/_exp_y79_scaleout_trim.py",
+      "sha256": "bc7dcaff9cab8276f6537f3be908cc0e3c913de4a423cc29a7fd79a1c47f8f6d"
+    },
+    {
+      "flags": [],
+      "path": "logs/_exp_y80_ranking_ml_refit.py",
+      "sha256": "500d67f8558b8fd4f50769c0431583a19b6179244830bf799ab9abcaeb833fab"
+    },
+    {
+      "flags": [],
+      "path": "logs/_exp_y81_onchain_safety.py",
+      "sha256": "9b3a39bc78773ddc1226ee953c173c6024885ca925651978ecc861788c4d3431"
+    },
+    {
+      "flags": [],
+      "path": "logs/audit/AUDIT_SCOPE_MANIFEST.json",
+      "sha256": "2336b8603fbb7a1f13aa2ea9c5a505f9f83e160d30762689d2a867f58bb30eb8"
+    },
+    {
+      "flags": [],
+      "path": "logs/audit/exp_inventory_summary.json",
+      "sha256": "3fb8fc2547eb76cad31bcddea8a5ba4c0bc2f86077760c9e9cba68bedaf0dc4e"
+    },
+    {
+      "flags": [],
+      "path": "logs/audit/forward_eval_latest.json",
+      "sha256": "0d145a4b00833771520a1e333cdda9018dde3504861ec1a1cbee84f0dfcaf319"
+    },
+    {
+      "flags": [],
+      "path": "logs/backup-pre-audit-20261118-151043/main.py",
+      "sha256": "a72bba2a96f976f28faa69dd431649468883aa599016759712408dd9e7d2cad8"
+    },
+    {
+      "flags": [],
+      "path": "logs/backup-pre-audit-20261118-151043/real_exec.py",
+      "sha256": "416a4139551335ac27ffd15ba77edc63881f1a1582d93b23000cb3062f4be5a8"
+    },
+    {
+      "flags": [],
+      "path": "logs/backup-pre-audit-20261118-151043/serve_ui.py",
+      "sha256": "7ad3dec0e78d0d71667507d70267f693e3c8f7b50983296c6b4d10946600f83d"
+    },
+    {
+      "flags": [],
+      "path": "logs/backup-pre-audit-20261118-151043/sim_rules.py",
+      "sha256": "fc2cef643e198db41f53eb8e2cfd6815c82f7f4de0e17f8aa987a7b628620544"
+    },
+    {
+      "flags": [],
+      "path": "logs/backup-pre-audit-20261118-151043/test_real_trade.py",
+      "sha256": "8c9039a1b0969abcc352bb2c45f26d15b57ea377aa824a1eff8d041fabf04d99"
+    },
+    {
+      "flags": [],
+      "path": "main.py",
+      "sha256": "75bdc24b6a877c0bb2a3e574a60a0ace485a5ed22118f5badeddff3cbb752925"
+    },
+    {
+      "flags": [],
+      "path": "memecoin_ai/__init__.py",
+      "sha256": "95c5b0ffe268920316c4f51adc582cfe8d0b12ddcedf0646d0b0fac44c6e7fb0"
+    },
+    {
+      "flags": [],
+      "path": "memecoin_ai/_build_initial_report.py",
+      "sha256": "1f4125d3fa0dee033ccf1953a209f79615040e5cbc6b7be129549cc9431f6ff1"
+    },
+    {
+      "flags": [],
+      "path": "memecoin_ai/ai_status.py",
+      "sha256": "bad9bef4f7b4639df025ca9b5f355f3ca5c5f77b2762592112a18e26beaf6552"
+    },
+    {
+      "flags": [],
+      "path": "memecoin_ai/align_serving.py",
+      "sha256": "05be2536f2c48d9e4381b4a3e03b13f0e46e887d02dd0c4213658b2394e74658"
+    },
+    {
+      "flags": [],
+      "path": "memecoin_ai/baseline.py",
+      "sha256": "5ad5eebb2ea9149d3f3710ade7f9210ee4ee27e31cb838f5baf5550bc1b7bf36"
+    },
+    {
+      "flags": [],
+      "path": "memecoin_ai/beats_baseline.py",
+      "sha256": "ebb1bd789c81905859cdfe7e704ccc84ffeca265ba2275464ad68313a7e597d4"
+    },
+    {
+      "flags": [],
+      "path": "memecoin_ai/calibration.py",
+      "sha256": "8268cb18a6bccb5515a761253f4ae3b4447f3a4fb350196e819ad83051e3c268"
+    },
+    {
+      "flags": [],
+      "path": "memecoin_ai/config.py",
+      "sha256": "c22a2572dea7614f7e1e3ba82e99da0ab6774df87a199c8120e4091dd414a99d"
+    },
+    {
+      "flags": [],
+      "path": "memecoin_ai/data_consolidation.py",
+      "sha256": "a8082423fb21dbe5e6e4c298750e8b530a19803a00396ec8993feaf5a87399b9"
+    },
+    {
+      "flags": [],
+      "path": "memecoin_ai/data_consolidation_report.py",
+      "sha256": "2fcc015867dc292eddd464c7abe77c2252350fba9291a0614e1924f4376d95e2"
+    },
+    {
+      "flags": [],
+      "path": "memecoin_ai/data_loader.py",
+      "sha256": "55e2ec69327fb1ccd5578f5329a278178fc37c4d3f30a9680bb95ce1b370985d"
+    },
+    {
+      "flags": [],
+      "path": "memecoin_ai/data_readiness.py",
+      "sha256": "0315d287df664251579b70b733abf155406c9d41684b407ff0f5798190c63699"
+    },
+    {
+      "flags": [],
+      "path": "memecoin_ai/data_readiness_report.py",
+      "sha256": "a11202b4665bfe4450e01cbe4bf046f97f3b20a7cb77dd8cfea7db6004a541dc"
+    },
+    {
+      "flags": [],
+      "path": "memecoin_ai/dataset_builder.py",
+      "sha256": "512257d243846fc4cd6a731ba0c430d2536f617b2dc7647dc855e72cc27e5ecc"
+    },
+    {
+      "flags": [],
+      "path": "memecoin_ai/demo_edge.py",
+      "sha256": "1291e56de24a396ed0d1124e72497542a1221f48c8976ee052546806b545a29a"
+    },
+    {
+      "flags": [],
+      "path": "memecoin_ai/demo_path_skip.py",
+      "sha256": "76f138d058cb8afe4d7fcb094748234069f583e64e663841905188b9f4689cf8"
+    },
+    {
+      "flags": [],
+      "path": "memecoin_ai/evaluation.py",
+      "sha256": "cc65702c2caf407564bbe7d724d80a110c85e7b4951e0583c802fff31c0b0b9d"
+    },
+    {
+      "flags": [],
+      "path": "memecoin_ai/features.py",
+      "sha256": "96ae5447bd79cab0e5c150ee11929e67140f268032d5f5b314c9485c59797e60"
+    },
+    {
+      "flags": [],
+      "path": "memecoin_ai/grace_burst_conditional_draft.py",
+      "sha256": "210099e00473052697ce7c3e8c60ef201d44c6ea92d630e71f2a9f67db5f5715"
+    },
+    {
+      "flags": [],
+      "path": "memecoin_ai/grok_session_improve.py",
+      "sha256": "24dd0343d646aa6884db0b168eeb89e7fa7abe2dc4cbfa903b4eb5f1bf56e716"
+    },
+    {
+      "flags": [],
+      "path": "memecoin_ai/grok_supervisor.py",
+      "sha256": "e08c92c9485e366ffe66e13652767892b7956e7ff7589632a8c57bac3fb4a298"
+    },
+    {
+      "flags": [],
+      "path": "memecoin_ai/infra_supervisor.py",
+      "sha256": "571bf34e30a4b863e6226ed27c054d76023135b034acec63b7e5ca94edec4ec7"
+    },
+    {
+      "flags": [],
+      "path": "memecoin_ai/intelligent_classification.py",
+      "sha256": "2a3d4ff264fa63bc40ef5dcf5f39f826c6f1344edc66efb3e1152fa0284484a1"
+    },
+    {
+      "flags": [],
+      "path": "memecoin_ai/label_yield_audit.py",
+      "sha256": "ca12243b32c8bf08e57360d3ec33735901011ce55a52d540ca1fe0c4187fd0a2"
+    },
+    {
+      "flags": [],
+      "path": "memecoin_ai/label_yield_monitor.py",
+      "sha256": "3c4f708b263cfd12c8262e4b594374becd0ac7b14f65ec61f7659290634f5100"
+    },
+    {
+      "flags": [],
+      "path": "memecoin_ai/labels.py",
+      "sha256": "eda2fb9216cb1b16608baceb709e6433d345a11ec64e4848174f956acee3762f"
+    },
+    {
+      "flags": [],
+      "path": "memecoin_ai/learning_prep.py",
+      "sha256": "f34a818c83ac2cc312be0006ef0d0c99d1675e281fde43f4e08cc8d2de94f4a0"
+    },
+    {
+      "flags": [],
+      "path": "memecoin_ai/llm_data_foundation.py",
+      "sha256": "f234693f6e0c41a17ea2b1545729bd635b0abdf01f02a793650ae4a1b6dc6dbe"
+    },
+    {
+      "flags": [],
+      "path": "memecoin_ai/maturity_assessment.py",
+      "sha256": "33f916554a86337cadfb610e08d4e3a49b8b94f51d14646eb1d6ea03621a599b"
+    },
+    {
+      "flags": [],
+      "path": "memecoin_ai/maturity_gate.py",
+      "sha256": "a3fc4fa0ed3c948e180778a72bb263ef599825ae4d34a2ca68926c7d95fef3c9"
+    },
+    {
+      "flags": [],
+      "path": "memecoin_ai/model_registry.py",
+      "sha256": "9d50a4e20cd2528ed55a346e85c9e65c2b73a95acbe9e145d108c356bf9ec128"
+    },
+    {
+      "flags": [],
+      "path": "memecoin_ai/models/lightgbm_300_y_plus_10_20261119T191434Z.txt",
+      "sha256": "daba4be99aa21e5f9251e8ea9cadd2b5aca2658db1d14fff44c211e720fd7a0f"
+    },
+    {
+      "flags": [],
+      "path": "memecoin_ai/models/lightgbm_300_y_plus_10_20261119T191528Z.txt",
+      "sha256": "daba4be99aa21e5f9251e8ea9cadd2b5aca2658db1d14fff44c211e720fd7a0f"
+    },
+    {
+      "flags": [],
+      "path": "memecoin_ai/models/lightgbm_300_y_plus_10_20261119T192533Z.txt",
+      "sha256": "7937faa4d9a70c8fa8128248f7ff10b5849b62fc22c8eeb1ae8e801462674dbc"
+    },
+    {
+      "flags": [],
+      "path": "memecoin_ai/models/lightgbm_300_y_plus_10_20261119T192624Z.txt",
+      "sha256": "5068e176e1149938f8987e16826f67c34dcf69535d1a6e69da530a4bedd37005"
+    },
+    {
+      "flags": [],
+      "path": "memecoin_ai/models/lightgbm_300_y_plus_10_20261119T192708Z.txt",
+      "sha256": "5068e176e1149938f8987e16826f67c34dcf69535d1a6e69da530a4bedd37005"
+    },
+    {
+      "flags": [],
+      "path": "memecoin_ai/models/lightgbm_300_y_plus_10_20261119T201236Z.txt",
+      "sha256": "8f5bc129fc8247a175ed57ef139f19c5b3712c95f8b88fa6b103596d6382d489"
+    },
+    {
+      "flags": [],
+      "path": "memecoin_ai/models/lightgbm_300_y_plus_10_20261120T005055Z.txt",
+      "sha256": "f376163ea93528066777bc2475d37abafbab9202d377fcf1a1418a25f27f2d46"
+    },
+    {
+      "flags": [],
+      "path": "memecoin_ai/models/lightgbm_300_y_plus_10_20261120T005109Z.txt",
+      "sha256": "f376163ea93528066777bc2475d37abafbab9202d377fcf1a1418a25f27f2d46"
+    },
+    {
+      "flags": [],
+      "path": "memecoin_ai/models/lightgbm_300_y_plus_10_20261120T005706Z.txt",
+      "sha256": "f376163ea93528066777bc2475d37abafbab9202d377fcf1a1418a25f27f2d46"
+    },
+    {
+      "flags": [],
+      "path": "memecoin_ai/models/lightgbm_300_y_plus_10_20261120T010306Z.txt",
+      "sha256": "f376163ea93528066777bc2475d37abafbab9202d377fcf1a1418a25f27f2d46"
+    },
+    {
+      "flags": [],
+      "path": "memecoin_ai/models/lightgbm_300_y_plus_10_20261120T010906Z.txt",
+      "sha256": "f376163ea93528066777bc2475d37abafbab9202d377fcf1a1418a25f27f2d46"
+    },
+    {
+      "flags": [],
+      "path": "memecoin_ai/models/lightgbm_300_y_plus_10_20261120T011506Z.txt",
+      "sha256": "f376163ea93528066777bc2475d37abafbab9202d377fcf1a1418a25f27f2d46"
+    },
+    {
+      "flags": [],
+      "path": "memecoin_ai/models/lightgbm_300_y_plus_10_20261120T013309Z.txt",
+      "sha256": "264feb9b61c5469cbcfcce609b4f61b199c6058707f77c4091e3d2c644f8db59"
+    },
+    {
+      "flags": [],
+      "path": "memecoin_ai/models/lightgbm_300_y_plus_10_20261120T020030Z.txt",
+      "sha256": "a892d49e21c20f1a9d38cbcbb87d4fac735c1a1307bdb6c17cc4e0d376c25543"
+    },
+    {
+      "flags": [],
+      "path": "memecoin_ai/models/lightgbm_60_y_plus_10_20261119T191431Z.txt",
+      "sha256": "0b35735a3a613a90c9549096f2a8f90c05bfd9128ad3aa1b3e64b3eae214c48c"
+    },
+    {
+      "flags": [],
+      "path": "memecoin_ai/models/lightgbm_60_y_plus_10_20261119T191526Z.txt",
+      "sha256": "0b35735a3a613a90c9549096f2a8f90c05bfd9128ad3aa1b3e64b3eae214c48c"
+    },
+    {
+      "flags": [],
+      "path": "memecoin_ai/models/lightgbm_60_y_plus_10_20261119T192530Z.txt",
+      "sha256": "02645da7b650ce684651ab83f7dc7249efe2b9e8fe1df4b36a3701b9c7be778f"
+    },
+    {
+      "flags": [],
+      "path": "memecoin_ai/models/lightgbm_60_y_plus_10_20261119T192621Z.txt",
+      "sha256": "f28a98784c7e73b9d9bf40bb4a965dbf1c73cda1e09df63e5381c66602209ffc"
+    },
+    {
+      "flags": [],
+      "path": "memecoin_ai/models/lightgbm_60_y_plus_10_20261119T192705Z.txt",
+      "sha256": "cdee98189a1351e3cca3f59b8e23f6c6ed3e8d30563e0b7db8d56f3408afa243"
+    },
+    {
+      "flags": [],
+      "path": "memecoin_ai/models/lightgbm_60_y_plus_10_20261119T201235Z.txt",
+      "sha256": "d2129f6bd0dd1e4c5c842a578b426d9379c9a3adc977e085d6a6a0a8ba58a66d"
+    },
+    {
+      "flags": [],
+      "path": "memecoin_ai/models/lightgbm_60_y_plus_5_20261119T201231Z.txt",
+      "sha256": "7dfe35bdbef322237ed43b0bda6f6ef95d46b3d894a49f789272d8c64cb7cc1c"
+    },
+    {
+      "flags": [],
+      "path": "memecoin_ai/models/lightgbm_900_y_plus_10_20261119T191434Z.txt",
+      "sha256": "da1503e055dae74d79a996d12d85fe2a60747a7d25b2405cf6e4f495bcf0e1cf"
+    },
+    {
+      "flags": [],
+      "path": "memecoin_ai/models/lightgbm_900_y_plus_10_20261119T191529Z.txt",
+      "sha256": "da1503e055dae74d79a996d12d85fe2a60747a7d25b2405cf6e4f495bcf0e1cf"
+    },
+    {
+      "flags": [],
+      "path": "memecoin_ai/models/lightgbm_900_y_plus_10_20261119T192534Z.txt",
+      "sha256": "fe15dc71a45a320fabab4ba7f3e0823e020ee21ecf1dda6c65453844119ece29"
+    },
+    {
+      "flags": [],
+      "path": "memecoin_ai/models/lightgbm_900_y_plus_10_20261119T192625Z.txt",
+      "sha256": "fe15dc71a45a320fabab4ba7f3e0823e020ee21ecf1dda6c65453844119ece29"
+    },
+    {
+      "flags": [],
+      "path": "memecoin_ai/models/lightgbm_900_y_plus_10_20261119T201237Z.txt",
+      "sha256": "5e88fc5f5ad58d38638ee5fdcde0c4f35e81d41dc218a1376488146413af44ab"
+    },
+    {
+      "flags": [],
+      "path": "memecoin_ai/paper_edge.py",
+      "sha256": "4feb9d423ba00c0c343ce8f81ea5266bd982782f38332475c4716d6a3da83469"
+    },
+    {
+      "flags": [],
+      "path": "memecoin_ai/paper_scorer.py",
+      "sha256": "feceb05f9a266ee0be632c986d1d8a5d1fe77eb04a58afc622414d638a5be08e"
+    },
+    {
+      "flags": [],
+      "path": "memecoin_ai/phase6_train_gate.py",
+      "sha256": "49f61b1e3b4e8d1e937e6116e5a1cbe8ccfd9260bc0ba6063d19b86bdb7971a3"
+    },
+    {
+      "flags": [],
+      "path": "memecoin_ai/phases_6_8.py",
+      "sha256": "f8093110cb035d83dda871199cef10af76f8e53934b897ad3bdd5f44101572a8"
+    },
+    {
+      "flags": [],
+      "path": "memecoin_ai/predict.py",
+      "sha256": "17dbaf20f2ed2c4e0527c369a8236ca04dcacd76e5124ff75366b8024b622e01"
+    },
+    {
+      "flags": [],
+      "path": "memecoin_ai/prediction_benchmark.py",
+      "sha256": "28530d3a0191981be2a10ef1c6b558980e1466cd4ded7cfebd92e8cf824bb6b4"
+    },
+    {
+      "flags": [],
+      "path": "memecoin_ai/pro_entry_filters.py",
+      "sha256": "018452f976361168bad7bb18549ad8e9e1cef9bdb83060453cf6c2309aa169f1"
+    },
+    {
+      "flags": [],
+      "path": "memecoin_ai/pro_thr.py",
+      "sha256": "e448379c8995103eda66e7e3447645aa7ade05df48fb7ca9851a4e70e57026f6"
+    },
+    {
+      "flags": [],
+      "path": "memecoin_ai/reports/initial_report.md",
+      "sha256": "010d5a4631422516374a011d8acf3c418519b37b61fa72a0e6b197f602aee679"
+    },
+    {
+      "flags": [],
+      "path": "memecoin_ai/reports/scoring_initial.md",
+      "sha256": "04190a054e9e7926a24a88cfa40ae7018ff82c0c4f7f86ca8f3276a5c7529e5d"
+    },
+    {
+      "flags": [],
+      "path": "memecoin_ai/sandbox_phases_6_8.py",
+      "sha256": "10c229655501f6c4185649ec1b9ea23d2ad1d988e7d7ebd964b5a2bc5ad96676"
+    },
+    {
+      "flags": [],
+      "path": "memecoin_ai/scoring_config.py",
+      "sha256": "09a692d893fbb43b4a1a23122f5772d8b7cc9ebbc349e050ff54e3c527abcb40"
+    },
+    {
+      "flags": [],
+      "path": "memecoin_ai/scoring_engine.py",
+      "sha256": "581e4224c374d8e0edfdf766081d8682d8b9c17c04973d6e5412e600b25d7062"
+    },
+    {
+      "flags": [],
+      "path": "memecoin_ai/scoring_evaluation.py",
+      "sha256": "a793d4c04c57feba2844ea9da08d48cfd3ebbdd2c46e282eb862adaa22b68a06"
+    },
+    {
+      "flags": [],
+      "path": "memecoin_ai/scoring_evaluation_report.py",
+      "sha256": "5675d774a2d2f357935e453d5f7d8aedc66cd6a0836efe270e74eb0bf3691b01"
+    },
+    {
+      "flags": [],
+      "path": "memecoin_ai/scoring_features.py",
+      "sha256": "c31a0ab76f41671e44f58bf1ecb4a9961907ff15d6ecb460b11890bc51ce474b"
+    },
+    {
+      "flags": [],
+      "path": "memecoin_ai/scoring_report.py",
+      "sha256": "995a92f727905fbfbee6b88788c89ed6fd80c092275b75d0777aa32ba7154904"
+    },
+    {
+      "flags": [],
+      "path": "memecoin_ai/shadow_engine.py",
+      "sha256": "2aefffee22d62e0e8a6192327abb50bc2154be9cbb1475106dc989f6506f284a"
+    },
+    {
+      "flags": [],
+      "path": "memecoin_ai/shadow_evaluation.py",
+      "sha256": "653dd6634020dc62dd4959bfed7b4894313e11dce2908ed3a7fed55d4c413f4c"
+    },
+    {
+      "flags": [],
+      "path": "memecoin_ai/token_analytics.py",
+      "sha256": "64d05ffa0cc960ee1f2897ceb523394d8f0cd0921d3ca1c64d4144bb3a557eec"
+    },
+    {
+      "flags": [],
+      "path": "memecoin_ai/token_analytics_advanced.py",
+      "sha256": "8dfe429c7a1254bb2a65712db452ea6e1e316ebd20ded6530bfff129e4e0b125"
+    },
+    {
+      "flags": [],
+      "path": "memecoin_ai/token_analytics_report.py",
+      "sha256": "f16d070a1d2e059ad2b639cbff9a8f5e3d24bbd4e65620a417bc2921f439d604"
+    },
+    {
+      "flags": [],
+      "path": "memecoin_ai/token_intelligence.py",
+      "sha256": "9b1f7bac6a9919f7b6cf36e87ada7796eb75b424a84178ab21b9d904971f6325"
+    },
+    {
+      "flags": [],
+      "path": "memecoin_ai/token_intelligence_report.py",
+      "sha256": "f53193d0b3c48242a4774dc7e9af2834bf14ad0f5bc96eb2577ab46822b9db30"
+    },
+    {
+      "flags": [],
+      "path": "memecoin_ai/token_intelligence_v2.py",
+      "sha256": "b9ef0d0e4525d891d5ac6f544da36c468b80f9c92cd41675a64f2c5df473a9f5"
+    },
+    {
+      "flags": [],
+      "path": "memecoin_ai/token_intelligence_v2_report.py",
+      "sha256": "ddc2da521b1fa22638b54b068fed9d56918ca8c4298b9cad564d1e49b4aa85ab"
+    },
+    {
+      "flags": [],
+      "path": "memecoin_ai/train.py",
+      "sha256": "e14e2ff80cafcdfeb2a8d53f6da4eca31c8a223f0d5d821e39c706ed9018a5b6"
+    },
+    {
+      "flags": [],
+      "path": "memecoin_ai/train_go_gap_forecast.py",
+      "sha256": "9a6c6936053d91cc621fccf986cbada4f849ac556badcf8a67bbe56863d1d8d1"
+    },
+    {
+      "flags": [],
+      "path": "memecoin_ai/train_go_readiness.py",
+      "sha256": "97a92d552579439755529f46db54b514b657bbc070994512e8768cf3464b84cc"
+    },
+    {
+      "flags": [],
+      "path": "memecoin_ai/train_validation.py",
+      "sha256": "c60591fafe9206486852bb7093afb53fb671cabcc5a5ab2ba6a274777674da01"
+    },
+    {
+      "flags": [],
+      "path": "memecoin_ai/x_signal.py",
+      "sha256": "1bc30edf63b27f537e646ec0e3b8f29ff5aa16f6b6ea8a4d82f0fee7a0ea1446"
+    },
+    {
+      "flags": [],
+      "path": "obs_collect.py",
+      "sha256": "b21784f6ba8387fa24ad33223cafbe9c9eb1f09c3fd6fb389d3021a990d147c1"
+    },
+    {
+      "flags": [],
+      "path": "obs_daily_report.py",
+      "sha256": "871a391644f3fb9f55080c1137186930152bffcf65664191dfc38ef3cbf26c95"
+    },
+    {
+      "flags": [],
+      "path": "obs_quality_report.py",
+      "sha256": "1a276eec7738da363b3e359efc58dc5f00200a667c0a8418a713a13f06d468aa"
+    },
+    {
+      "flags": [],
+      "path": "prereg/forward_test_001.yaml",
+      "sha256": "8c551ea0e496e78febd5c7a279797d49f730ad1d32de7267af06035b2c9be11e"
+    },
+    {
+      "flags": [],
+      "path": "real_exec.py",
+      "sha256": "6e2ee88d52c95be6c574f327d08e58ef00985d127b90ed608b402f28f23ebf27"
+    },
+    {
+      "flags": [],
+      "path": "requirements.txt",
+      "sha256": "3876513b44b2ae88eb243ba9f1baec72d77219c630c5ac3862839df6b276a283"
+    },
+    {
+      "flags": [],
+      "path": "serve_ui.py",
+      "sha256": "72b83621aa3430ec01bd54560a8d62ad540f59ad244e7e917086cf444c87a5b1"
+    },
+    {
+      "flags": [],
+      "path": "sim_rules.py",
+      "sha256": "a19f98af615e85e026df9267f356829397109d8199aa77c015a1a05166d28fc6"
+    },
+    {
+      "flags": [],
+      "path": "suivi_quotidien_report.py",
+      "sha256": "8ce60b067c1007674adcf92d3e3665351365baa70e4fb7dd0b647ccba2abb3bf"
+    },
+    {
+      "flags": [],
+      "path": "test_audit_fidelity.py",
+      "sha256": "ce0aaa949e59b9905c408c428ded9d9c08966e32d17d70c6fb56bef53ee090ae"
+    },
+    {
+      "flags": [],
+      "path": "test_demo_edge.py",
+      "sha256": "24196224b423cb93e8a66e8485d99767a3a6903922a0a0ab7c182c07cb7a5b6a"
+    },
+    {
+      "flags": [],
+      "path": "test_demo_path_skip.py",
+      "sha256": "cbdbee8e0880896fb39f8923d73a1e09761832472b5db6d49011d177177a4e09"
+    },
+    {
+      "flags": [],
+      "path": "test_grace_burst_conditional_draft.py",
+      "sha256": "2e0c532e1c90a52149f439602c220a456d6f4c1372a31d91eae0dc500a5fdb7b"
+    },
+    {
+      "flags": [],
+      "path": "test_label_yield_monitor.py",
+      "sha256": "0ba0d7efb5ba7e9b1554be289c27d369fdbe402108a1b59c966b4a59068cb94b"
+    },
+    {
+      "flags": [],
+      "path": "test_memecoin_ai.py",
+      "sha256": "3872f4c4bdfd7d2d58a6ec05e62d31ed157ac2f786194c6f050e1ad3cf2e1771"
+    },
+    {
+      "flags": [],
+      "path": "test_memecoin_ai_anti_rug_regression.py",
+      "sha256": "3dbdca28186f1c2d27f811b4b06dc8ff5fbbdbbc3254314d919ef95302788071"
+    },
+    {
+      "flags": [],
+      "path": "test_memecoin_ai_classification.py",
+      "sha256": "11c6a35dbdffcdc3ce0aed63682cd71fb64a1184ef8096491b11f7e1ed064061"
+    },
+    {
+      "flags": [],
+      "path": "test_memecoin_ai_data_consolidation.py",
+      "sha256": "7c1ecc55639f1fc3dc1b3f925cb5917ab2dce28872e39e026b23dd70fde69517"
+    },
+    {
+      "flags": [],
+      "path": "test_memecoin_ai_data_readiness.py",
+      "sha256": "137f243800a594611b708c5ba9110ce202e69ad4e94eb74b48614e9bdffc8a15"
+    },
+    {
+      "flags": [],
+      "path": "test_memecoin_ai_evaluation.py",
+      "sha256": "00cc2cc85da1d710573b7c4020c2a20fa85bd214e1124c676776327ad0118c80"
+    },
+    {
+      "flags": [],
+      "path": "test_memecoin_ai_grok_supervisor.py",
+      "sha256": "a7694bfc6acaf16f62c8f8bdabb3d9d319d971df70b458dc17c4198b38960a3b"
+    },
+    {
+      "flags": [],
+      "path": "test_memecoin_ai_label_yield_audit.py",
+      "sha256": "34227a0ecd5f861f7d3669835c0bae2da9833cbd5475698d2896c592088e6bc2"
+    },
+    {
+      "flags": [],
+      "path": "test_memecoin_ai_labels_lateness.py",
+      "sha256": "10cb965819797f7dc581ea990a7f4b22099149102a3c8cfc298f1a7f82ef4a34"
+    },
+    {
+      "flags": [],
+      "path": "test_memecoin_ai_llm_foundation.py",
+      "sha256": "e95d3edb65f0b315206fcd1786f83485685b0bb676ac07e1386c99a7e5a80c92"
+    },
+    {
+      "flags": [],
+      "path": "test_memecoin_ai_maturity_gate.py",
+      "sha256": "162d02417d3a737a6bea02306784e958dfad0c14c5c8c1a09c26f89533a0b33b"
+    },
+    {
+      "flags": [],
+      "path": "test_memecoin_ai_paper_robustness.py",
+      "sha256": "fefad1cc36810be2766499125d2645ad41cf5353cdde53902eb044ef49fbbb2d"
+    },
+    {
+      "flags": [],
+      "path": "test_memecoin_ai_phases_6_8.py",
+      "sha256": "235ee453539224ef12a55c8a3406d1a5732c4563a514cc560293ade699a49179"
+    },
+    {
+      "flags": [],
+      "path": "test_memecoin_ai_phases_6_8_sandbox.py",
+      "sha256": "f849b5d48355a4494b113a8bf669a1006f61b1c8cc97448d4a0412c8b6b347d4"
+    },
+    {
+      "flags": [],
+      "path": "test_memecoin_ai_scoring.py",
+      "sha256": "07b68e29e857a37bca89e8387f41de1c82a269b04e0053c4aa61326602b769f4"
+    },
+    {
+      "flags": [],
+      "path": "test_memecoin_ai_shadow.py",
+      "sha256": "8481df8373a2d37959b99628d5c697afa872ee53605e6743433cf09ca2043706"
+    },
+    {
+      "flags": [],
+      "path": "test_memecoin_ai_token_analytics.py",
+      "sha256": "a0470c98fe1f48eb7a26326e6f13929611456267911c8e9f242c615b70c7afd2"
+    },
+    {
+      "flags": [],
+      "path": "test_memecoin_ai_token_analytics_advanced.py",
+      "sha256": "b5cf0478a9cd9feaa5adf2a648a2ca534db09f7fb227f3437976a877f5b4ff82"
+    },
+    {
+      "flags": [],
+      "path": "test_memecoin_ai_token_intelligence.py",
+      "sha256": "e25e08e9d5b31ced7c2e9980bc5e8f9ce796b41071fa8a431b4f46fd17a3d781"
+    },
+    {
+      "flags": [],
+      "path": "test_memecoin_ai_token_intelligence_v2.py",
+      "sha256": "56d815a84961a618b3a10cda3416434b58cbba0add355697bcbf72342a0a5ca5"
+    },
+    {
+      "flags": [],
+      "path": "test_memecoin_ai_train_experiment.py",
+      "sha256": "352dcb039bcd4c97d451f1f1eae6209748c3385c1520b1bcd4dd0f1ccdcdbd40"
+    },
+    {
+      "flags": [],
+      "path": "test_memecoin_ai_train_go_gap_forecast.py",
+      "sha256": "3541a840700556c42273ea799416c19ec46b2de141c5ca283adfee69055c19b2"
+    },
+    {
+      "flags": [],
+      "path": "test_memecoin_ai_x_signal.py",
+      "sha256": "9b59649c60d738e7e39676d1af34a6afbc10f1950890227fa51e4979284efe41"
+    },
+    {
+      "flags": [],
+      "path": "test_obs_collect.py",
+      "sha256": "214d15677f9b4e0b213e9c608ecc5844ea8bf30540eb76f9d1e06c76b9376281"
+    },
+    {
+      "flags": [],
+      "path": "test_obs_collect_paper_liq_priority.py",
+      "sha256": "eaf761be2faef669126247e92c4c9a6f8aeece99374c013d653a4a9df2a20315"
+    },
+    {
+      "flags": [],
+      "path": "test_obs_collection_optimization_v1.py",
+      "sha256": "900d6c875e7bbac352cce3a58964cf313250405f10f9040a9b72fe0366441b4f"
+    },
+    {
+      "flags": [],
+      "path": "test_obs_quality_report.py",
+      "sha256": "a4bc8d85f71a7c184d74b8c4c4edf2a880963398d86d50ea2ea2628c1727d3fb"
+    },
+    {
+      "flags": [],
+      "path": "test_paper_scorer_align.py",
+      "sha256": "fc95784a7087d15cbec2ba8f546fa87975471f3d25512129bed7c4dc57c3c53a"
+    },
+    {
+      "flags": [],
+      "path": "test_pro_entry_wide_ratio.py",
+      "sha256": "7372a386566f1f48730fb714e0f5177ad2da18a83f6c1c4ce6d7e952aba0dd62"
+    },
+    {
+      "flags": [],
+      "path": "test_real_trade.py",
+      "sha256": "75e455cd5a638c435bacc017c6b7de3b3e620abe8c7ea6d36bb8e314916e5507"
+    },
+    {
+      "flags": [],
+      "path": "test_serve_ui_ai_goal_sections.py",
+      "sha256": "6e082b024677610529d7ef3f24358605f8b5f2cbeae55afebecb3a01b4ec3600"
+    },
+    {
+      "flags": [],
+      "path": "test_train_go_watcher_helpers.py",
+      "sha256": "b9810c7f1148a341dd49b11ece9c710095d5aa8e30f6ba8a148d17f3dc9c1b9a"
+    },
+    {
+      "flags": [],
+      "path": "windows/_demo_singleton.py",
+      "sha256": "9e242cddf7b22ebc2e3b675603a0a61508156581d4ad8209c710f083467322d2"
+    },
+    {
+      "flags": [],
+      "path": "windows/lancer.ps1",
+      "sha256": "1ddced1754afd325b6595fee4ac73393a9a8f6254a565d87695cb10a1c0669c1"
+    },
+    {
+      "flags": [],
+      "path": "windows/lancer_demo.py",
+      "sha256": "48a20a97c5853ef1c04cf26a434c24e8f84242cdb8fa78a06dee729e1ac0b75f"
+    },
+    {
+      "flags": [],
+      "path": "windows/lancer_pc.py",
+      "sha256": "7b8a85709b413007d2da1f182b38e9da726850d2491c5be6c57e5978f3610384"
+    },
+    {
+      "flags": [],
+      "path": "windows/lancer_suivi_quotidien.ps1",
+      "sha256": "8757d33da238365c765372f5125f31cb7800b9c22f7219267e4e7ee99383be61"
+    }
+  ],
+  "freeze_id": "20261123T230611Z-0cbf688",
+  "role": "BASELINE_ACTIVE",
+  "root_hint": ".",
+  "verdict": "PASS"
+}

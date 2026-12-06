@@ -1,0 +1,104 @@
+[
+  {
+    "tape": "tape_cliff",
+    "A_quotes": 2,
+    "B_quotes": 2,
+    "A_recovered": 0,
+    "B_recovered": 0,
+    "A_stale": 0,
+    "B_stale": 0,
+    "A_missed": 0,
+    "B_missed": 0,
+    "A_pnl": -9.1,
+    "B_pnl": -9.1,
+    "A_mark_lat": 0.0,
+    "B_mark_lat": 0.0,
+    "A_exit_lat": [
+      0
+    ],
+    "B_exit_lat": [
+      0
+    ],
+    "starved_B": 0
+  },
+  {
+    "tape": "tape_429_then_rug",
+    "A_quotes": 3,
+    "B_quotes": 3,
+    "A_recovered": 0,
+    "B_recovered": 0,
+    "A_stale": 0,
+    "B_stale": 0,
+    "A_missed": 0,
+    "B_missed": 0,
+    "A_pnl": null,
+    "B_pnl": null,
+    "A_mark_lat": null,
+    "B_mark_lat": 2.0,
+    "A_exit_lat": [],
+    "B_exit_lat": [],
+    "starved_B": 0
+  },
+  {
+    "tape": "tape_scan_starve",
+    "A_quotes": 1,
+    "B_quotes": 2,
+    "A_recovered": 0,
+    "B_recovered": 0,
+    "A_stale": 0,
+    "B_stale": 0,
+    "A_missed": 0,
+    "B_missed": 0,
+    "A_pnl": -4.0,
+    "B_pnl": -4.0,
+    "A_mark_lat": 0.0,
+    "B_mark_lat": 0.0,
+    "A_exit_lat": [
+      0
+    ],
+    "B_exit_lat": [
+      0
+    ],
+    "starved_B": 0
+  },
+  {
+    "tape": "tape_budget_10",
+    "A_quotes": 10,
+    "B_quotes": 8,
+    "A_recovered": 0,
+    "B_recovered": 0,
+    "A_stale": 0,
+    "B_stale": 0,
+    "A_missed": 0,
+    "B_missed": 0,
+    "A_pnl": null,
+    "B_pnl": null,
+    "A_mark_lat": 0.0,
+    "B_mark_lat": 0.0,
+    "A_exit_lat": [],
+    "B_exit_lat": [],
+    "starved_B": 2
+  },
+  {
+    "tape": "tape_trail_hot",
+    "A_quotes": 1,
+    "B_quotes": 1,
+    "A_recovered": 0,
+    "B_recovered": 0,
+    "A_stale": 0,
+    "B_stale": 0,
+    "A_missed": 0,
+    "B_missed": 0,
+    "A_pnl": 0.5,
+    "B_pnl": 0.5,
+    "A_mark_lat": 0.0,
+    "B_mark_lat": 0.0,
+    "A_exit_lat": [
+      0
+    ],
+    "B_exit_lat": [
+      0
+    ],
+    "starved_B": 0
+  }
+]

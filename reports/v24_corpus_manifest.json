@@ -1,0 +1,79 @@
+{
+  "created_at": "2026-11-25T07:44:01.166929+00:00",
+  "dest_dir": "E:\\art\u00e9mis\\artemis-v2-lab\\fixtures\\data\\full_20261125",
+  "REAL_ORDERS": "no",
+  "ISO_02": "unresolved",
+  "probe_before_ok": true,
+  "probe_after_ok": true,
+  "baseline_sha": "a66e94a747be104f99bc57a45899a3af2511ad5e92b7f0f469b5e1fd86ff33d1",
+  "files": [
+    {
+      "name": "obs_events.jsonl",
+      "src": "E:\\art\u00e9mis\\bot-pc\\logs\\obs_events.jsonl",
+      "dest": "E:\\art\u00e9mis\\artemis-v2-lab\\fixtures\\data\\full_20261125\\obs_events.jsonl",
+      "bytes": 24735272,
+      "sha256": "29cce0a6350c1b8c5ae359edcd2f1b05a5687099f934a96b4a18f8587c69641a",
+      "src_sha256": "29cce0a6350c1b8c5ae359edcd2f1b05a5687099f934a96b4a18f8587c69641a",
+      "samefile": false
+    },
+    {
+      "name": "jupiter_midhold_marks.jsonl",
+      "src": "E:\\art\u00e9mis\\bot-pc\\logs\\jupiter_midhold_marks.jsonl",
+      "dest": "E:\\art\u00e9mis\\artemis-v2-lab\\fixtures\\data\\full_20261125\\jupiter_midhold_marks.jsonl",
+      "bytes": 9176319,
+      "sha256": "5714f2789d7845beb38a6969c9490ce0c72de71e0da4f6ea9f57ffaa0a0ec55f",
+      "src_sha256": "5714f2789d7845beb38a6969c9490ce0c72de71e0da4f6ea9f57ffaa0a0ec55f",
+      "samefile": false
+    },
+    {
+      "name": "score_observations.jsonl",
+      "src": "E:\\art\u00e9mis\\bot-pc\\logs\\score_observations.jsonl",
+      "dest": "E:\\art\u00e9mis\\artemis-v2-lab\\fixtures\\data\\full_20261125\\score_observations.jsonl",
+      "bytes": 2662506,
+      "sha256": "0cbf599344d444d05c12ddc80564f5421a2cc82031c0d49e7ef27e780bd075e7",
+      "src_sha256": "0cbf599344d444d05c12ddc80564f5421a2cc82031c0d49e7ef27e780bd075e7",
+      "samefile": false
+    },
+    {
+      "name": "obs_followups.json",
+      "src": "E:\\art\u00e9mis\\bot-pc\\logs\\obs_followups.json",
+      "dest": "E:\\art\u00e9mis\\artemis-v2-lab\\fixtures\\data\\full_20261125\\obs_followups.json",
+      "bytes": 336756,
+      "sha256": "21c40ffd2833dd77eddede75419fafd46a2d19056cf18f809b53a9f1c4075928",
+      "src_sha256": "21c40ffd2833dd77eddede75419fafd46a2d19056cf18f809b53a9f1c4075928",
+      "samefile": false
+    },
+    {
+      "name": "ai_yield_combo_v1_meta.json",
+      "src": "E:\\art\u00e9mis\\bot-pc\\logs\\ai_yield_combo_v1_meta.json",
+      "dest": "E:\\art\u00e9mis\\artemis-v2-lab\\fixtures\\data\\full_20261125\\ai_yield_combo_v1_meta.json",
+      "bytes": 2683,
+      "sha256": "d587baeb11fa1764428bba25d37f8e5128103d62442e263fe0dc45b8ff0447e8",
+      "src_sha256": "d587baeb11fa1764428bba25d37f8e5128103d62442e263fe0dc45b8ff0447e8",
+      "samefile": false
+    },
+    {
+      "name": "ai_yield_combo_v1_fills.jsonl",
+      "src": "E:\\art\u00e9mis\\bot-pc\\logs\\ai_yield_combo_v1_fills.jsonl",
+      "dest": "E:\\art\u00e9mis\\artemis-v2-lab\\fixtures\\data\\full_20261125\\ai_yield_combo_v1_fills.jsonl",
+      "bytes": 1610,
+      "sha256": "29c01a138496bc6e0b58cff5bd7a62525088acb849bccacb38edb4f4ad9f8acf",
+      "src_sha256": "29c01a138496bc6e0b58cff5bd7a62525088acb849bccacb38edb4f4ad9f8acf",
+      "samefile": false
+    },
+    {
+      "name": "demo_closed_full.json",
+      "src": "E:\\art\u00e9mis\\bot-pc\\logs\\demo_state.json",
+      "dest": "E:\\art\u00e9mis\\artemis-v2-lab\\fixtures\\data\\full_20261125\\demo_closed_full.json",
+      "bytes": 39236,
+      "sha256": "1a1a91a35b802fe1c4fb2749607fcc80bd604b80c31be5b7f1f8b6afdb8147ed",
+      "n_closed": 30,
+      "n_open_reported": 1
+    }
+  ],
+  "missing": [
+    "paper_scorer_meta.json"
+  ],
+  "sha_mismatches": [],
+  "ok": true
+}

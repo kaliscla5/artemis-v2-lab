@@ -1,0 +1,23 @@
+See v23_unittest.txt for full V2.1+V2.2+V2.3 run.
+.TestDataV23.test_D07_stale_classification_via_books) ... ok
+test_D08_unknown_label_and_missing_quote (tests.test_data_v23.TestDataV23.test_D08_unknown_label_and_missing_quote) ... ok
+test_D09_http_429_quality_class (tests.test_data_v23.TestDataV23.test_D09_http_429_quality_class) ... ok
+test_D10_era_separation_in_opp_id (tests.test_data_v23.TestDataV23.test_D10_era_separation_in_opp_id) ... ok
+test_D11_features_vs_labels_separation (tests.test_data_v23.TestDataV23.test_D11_features_vs_labels_separation) ... ok
+test_D12_dataset_reproducible (tests.test_data_v23.TestDataV23.test_D12_dataset_reproducible) ... ok
+test_D13_history_preserved_snapshot_manifest (tests.test_data_v23.TestDataV23.test_D13_history_preserved_snapshot_manifest) ... ok
+test_D14_baseline_immutable (tests.test_data_v23.TestDataV23.test_D14_baseline_immutable) ... ok
+test_D15_refused_never_executed_outcome (tests.test_data_v23.TestDataV23.test_D15_refused_never_executed_outcome) ... ok
+test_D16_theoretical_not_confirmed (tests.test_data_v23.TestDataV23.test_D16_theoretical_not_confirmed) ... ok
+test_D17_stats_leakage_reuse (tests.test_data_v23.TestDataV23.test_D17_stats_leakage_reuse) ... ok
+test_D18_impact_coverage_definition (tests.test_data_v23.TestDataV23.test_D18_impact_coverage_definition) ... ok
+test_D19_regime_not_a_filter (tests.test_data_v23.TestDataV23.test_D19_regime_not_a_filter) ... ok
+test_D20_confirmed_pnl_from_closed (tests.test_data_v23.TestDataV23.test_D20_confirmed_pnl_from_closed) ... ok
+test_D21_hold_features_not_in_entry_registry_overlap (tests.test_data_v23.TestDataV23.test_D21_hold_features_not_in_entry_registry_overlap) ... ok
+test_D22_feature_set_version_present (tests.test_data_v23.TestDataV23.test_D22_feature_set_version_present) ... ok
+test_D23_no_bot_pc_write_surface_in_artemis_data (tests.test_data_v23.TestDataV23.test_D23_no_bot_pc_write_surface_in_artemis_data) ... ok
+
+----------------------------------------------------------------------
+Ran 81 tests in 0.659s
+
+OK

@@ -1,0 +1,30 @@
+{
+  "id": "tape_budget_10",
+  "ticks": 1,
+  "tick_sec": 1.0,
+  "budget": {"MARK": 8, "SCAN": 1, "OBS": 0},
+  "positions": [
+    {"position_id": "sl", "size_usd": 22, "cost_lamports": 1000000000, "balance": 1000, "opened_at": 0, "seed_sol_m": 0.68, "peak_multiple": 1.0},
+    {"position_id": "p1", "size_usd": 10, "cost_lamports": 1000000000, "balance": 1000, "opened_at": 1, "seed_sol_m": 1.0, "peak_multiple": 1.0},
+    {"position_id": "p2", "size_usd": 10, "cost_lamports": 1000000000, "balance": 1000, "opened_at": 2, "seed_sol_m": 1.0, "peak_multiple": 1.0},
+    {"position_id": "p3", "size_usd": 10, "cost_lamports": 1000000000, "balance": 1000, "opened_at": 3, "seed_sol_m": 1.0, "peak_multiple": 1.0},
+    {"position_id": "p4", "size_usd": 10, "cost_lamports": 1000000000, "balance": 1000, "opened_at": 4, "seed_sol_m": 1.0, "peak_multiple": 1.0},
+    {"position_id": "p5", "size_usd": 10, "cost_lamports": 1000000000, "balance": 1000, "opened_at": 5, "seed_sol_m": 1.0, "peak_multiple": 1.0},
+    {"position_id": "p6", "size_usd": 10, "cost_lamports": 1000000000, "balance": 1000, "opened_at": 6, "seed_sol_m": 1.0, "peak_multiple": 1.0},
+    {"position_id": "p7", "size_usd": 10, "cost_lamports": 1000000000, "balance": 1000, "opened_at": 7, "seed_sol_m": 1.0, "peak_multiple": 1.0},
+    {"position_id": "p8", "size_usd": 10, "cost_lamports": 1000000000, "balance": 1000, "opened_at": 8, "seed_sol_m": 1.0, "peak_multiple": 1.0},
+    {"position_id": "p9", "size_usd": 10, "cost_lamports": 1000000000, "balance": 1000, "opened_at": 9, "seed_sol_m": 1.0, "peak_multiple": 1.0}
+  ],
+  "marks": {
+    "sl": [{"tick": 0, "http_status": 200, "sol_m": 0.68, "out_lamports": 680000000, "amount_quoted": 1000, "balance": 1000}],
+    "p1": [{"tick": 0, "http_status": 200, "sol_m": 1.0, "out_lamports": 1000000000, "amount_quoted": 1000, "balance": 1000}],
+    "p2": [{"tick": 0, "http_status": 200, "sol_m": 1.0, "out_lamports": 1000000000, "amount_quoted": 1000, "balance": 1000}],
+    "p3": [{"tick": 0, "http_status": 200, "sol_m": 1.0, "out_lamports": 1000000000, "amount_quoted": 1000, "balance": 1000}],
+    "p4": [{"tick": 0, "http_status": 200, "sol_m": 1.0, "out_lamports": 1000000000, "amount_quoted": 1000, "balance": 1000}],
+    "p5": [{"tick": 0, "http_status": 200, "sol_m": 1.0, "out_lamports": 1000000000, "amount_quoted": 1000, "balance": 1000}],
+    "p6": [{"tick": 0, "http_status": 200, "sol_m": 1.0, "out_lamports": 1000000000, "amount_quoted": 1000, "balance": 1000}],
+    "p7": [{"tick": 0, "http_status": 200, "sol_m": 1.0, "out_lamports": 1000000000, "amount_quoted": 1000, "balance": 1000}],
+    "p8": [{"tick": 0, "http_status": 200, "sol_m": 1.0, "out_lamports": 1000000000, "amount_quoted": 1000, "balance": 1000}],
+    "p9": [{"tick": 0, "http_status": 200, "sol_m": 1.0, "out_lamports": 1000000000, "amount_quoted": 1000, "balance": 1000}]
+  }
+}

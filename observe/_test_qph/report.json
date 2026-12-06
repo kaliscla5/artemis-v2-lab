@@ -1,0 +1,43 @@
+{
+  "summary": {
+    "started": 0.0,
+    "ended": 0.0,
+    "hours": 1,
+    "quotes": 1,
+    "cap": 10,
+    "quotes_per_hour": 60.0,
+    "stopped": "deadline",
+    "n_labeled": 1,
+    "n_open_jobs": 1,
+    "n_backoffs": 0,
+    "label_15": {
+      "collapse": 0,
+      "survivor": 0,
+      "unpriced": 1
+    },
+    "label_60": {
+      "collapse": 0,
+      "survivor": 0,
+      "unpriced": 1
+    },
+    "notional_usd": 10.0,
+    "edge_claim": false,
+    "REAL_ORDERS": "no",
+    "phase9": "forbidden"
+  },
+  "rows": [
+    {
+      "mint": "MintSpin",
+      "detect_ts": 0.0,
+      "amount_raw": 10,
+      "decimals_assumed": false,
+      "out_t0": 1000000,
+      "out_15": null,
+      "out_60": null,
+      "label_15": "unpriced",
+      "label_60": "unpriced",
+      "notional_usd": 10.0,
+      "edge_claim": false
+    }
+  ]
+}

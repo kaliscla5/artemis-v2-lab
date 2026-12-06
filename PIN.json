@@ -1,0 +1,50 @@
+{
+  "created_at": "2026-11-24T22:35:00+01:00",
+  "seed": "executed_bytes",
+  "git_head": "7cef8f3246922d7beb0813240ea82536aa16d52f",
+  "freeze_id": "20261123T230611Z-0cbf688",
+  "stale_sec": 30,
+  "stale_sec_status": "hypothesis",
+  "kill_thresholds": {
+    "DEMO_KILL_DAILY_LOSS_USD": 120,
+    "DEMO_KILL_SESSION_DD_USD": 120,
+    "DEMO_KILL_LOSS_STREAK": 6
+  },
+  "pid_observed_at_plan": 9396,
+  "baseline_sha256": "a66e94a747be104f99bc57a45899a3af2511ad5e92b7f0f469b5e1fd86ff33d1",
+  "module_sha256": {
+    "real_exec.py": "47a4b5150b3ebd1ecb7f840de207b99baebadbef972a307b0345a204b858d45f",
+    "main.py": "32eb6a371088f6540252508354787ae0b0907c3f256a681fe6c200b379745d19",
+    "sim_rules.py": "a19f98af615e85e026df9267f356829397109d8199aa77c015a1a05166d28fc6",
+    "obs_collect.py": "4d7d969f28ad2fc22f729aace26508547303f76c1361327a94b917dafe1777d8",
+    "memecoin_ai/demo_edge.py": "89b7b1a6a5c9908dd854baf3d29ffc4de789b470af3b2ce5865736eec053833e",
+    "windows/lancer_demo_exec.py": "c30f44aeafd2f78b10b1a2771f9d75d303a7bdc959bfdf984e523e741308199f",
+    "windows/_demo_singleton.py": "9e242cddf7b22ebc2e3b675603a0a61508156581d4ad8209c710f083467322d2",
+    "audit/pnl.py": "0429e24e66f9703c7711f313a1d965648c2c10e677d920dd010cbd1f892649e2",
+    "audit/pnl_label_exec.py": "382bb45eade44a7af12c9480f084640e86624a802a1f82fce7ef21eb189c1e86",
+    "audit/paper_vs_live.py": "72dd1f3e3cd99e98246544bc8b187545b5bb832c76c14c732c023c04206ec3f3",
+    "audit/era.py": "ee4484a0d7a28506554dd0e169424effc32337f46afbb4941f0e61cf0cf49be2",
+    "audit/gates.py": "483e00a5060bbfe9c63ad5eae7b6f2479c26cadeac5f553c86c9e222f0c39dc2"
+  },
+  "copied": [
+    "real_exec.py",
+    "main.py",
+    "sim_rules.py",
+    "obs_collect.py",
+    "requirements.txt",
+    "memecoin_ai/demo_edge.py",
+    "windows/lancer_demo_exec.py",
+    "windows/_demo_singleton.py",
+    "audit/pnl.py",
+    "audit/pnl_label_exec.py",
+    "audit/paper_vs_live.py",
+    "audit/era.py",
+    "audit/gates.py",
+    "logs/audit/BASELINE_ACTIVE_20261123T230611Z-0cbf688_hashes.json"
+  ],
+  "notes": [
+    "git_head is repository HEAD, not a claim that HEAD contains the engine.",
+    "module_sha256 are executed-byte copies. REAL_ORDERS is not read from .env.",
+    "Phase 9 forbidden. No market process started from this lab."
+  ]
+}

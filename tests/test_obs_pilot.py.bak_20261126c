@@ -1,0 +1,93 @@
+"""Collector guards. No network."""
+
+from __future__ import annotations
+
+import json
+import unittest
+from pathlib import Path
+
+from artemis_obs.guard import OutputWriteForbidden, assert_output_write, write_text
+from artemis_obs.pilot import PilotConfig, PilotState, ingest, run_pilot, step
+from artemis_obs.quote import QuoteStop, label_horizon, parse_quote, token_amount_raw
+
+PKG = Path(__file__).resolve().parents[1] / "artemis_obs"
+BANNED = ("bot" + "-pc", ".env", "seed", "PRIVATE", "XAI", "HELIUS", "api_key", "swapTransaction")
+
+
+class TestObsPilot(unittest.TestCase):
+    def test_source_has_no_secret_refs(self):
+        blob = "\n".join(path.read_text(encoding="utf-8") for path in PKG.glob("*.py")).lower()
+        for word in BANNED:
+            self.assertNotIn(word.lower(), blob)
+
+    def test_write_outside_output_refused(self):
+        root = Path(__file__).resolve().parents[1] / "observe" / "pilot24"
+        with self.assertRaises(OutputWriteForbidden):
+            assert_output_write(root.parent / "nope.txt", root)
+
+    def test_write_inside_output_ok(self):
+        root = Path(__file__).resolve().parents[1] / "observe" / "_test_out"
+        target = root / "ok.txt"
+        write_text(target, "ok", root)
+        self.assertEqual(target.read_text(encoding="utf-8"), "ok")
+        target.unlink()
+
+    def test_429_stops(self):
+        def http(_url: str):
+            raise QuoteStop(429)
+
+        now = {"t": 1_000.0}
+        lines = [
+            json.dumps(
+                {"event": "detect", "mint": "Mint111", "ts": 1000.0, "price_usd": 0.001, "decimals": 6}
+            )
+        ]
+        out = Path(__file__).resolve().parents[1] / "observe" / "_test_429"
+        payload = run_pilot(
+            PilotConfig(input_path=Path("unused"), output_root=out, hours=1, cap=10, min_gap_sec=0),
+            clock=lambda: now["t"],
+            http=http,
+            sleep=lambda _s: None,
+            input_lines=lines,
+        )
+        self.assertEqual(payload["stopped"], "http_429")
+        self.assertEqual(payload["quotes"], 0)
+
+    def test_cap_and_labels(self):
+        calls = {"n": 0}
+
+        def http(_url: str):
+            calls["n"] += 1
+            # t0 out 1_000_000 ; later outs 10_000 => collapse
+            out = 1_000_000 if calls["n"] == 1 else 10_000
+            return 200, {"outAmount": str(out)}
+
+        clock_box = {"t": 0.0}
+
+        def clock() -> float:
+            return clock_box["t"]
+
+        lines = [
+            json.dumps({"event": "detect", "mint": "Mint222", "ts": 0.0, "price_usd": 1.0, "decimals": 0})
+        ]
+        out = Path(__file__).resolve().parents[1] / "observe" / "_test_cap"
+        state = PilotState(started=0.0)
+        ingest(lines, state, 0.0)
+        step(state, PilotConfig(input_path=Path("unused"), output_root=out, cap=1, min_gap_sec=0), 0.0, http)
+        self.assertEqual(state.stopped, "cap")
+        self.assertEqual(state.quotes, 1)
+        self.assertEqual(label_horizon(1_000_000, 10_000), "collapse")
+        self.assertEqual(label_horizon(1_000_000, 900_000), "survivor")
+        self.assertEqual(label_horizon(None, 1), "unpriced")
+        self.assertIsNone(token_amount_raw(0, 6))
+        with self.assertRaises(QuoteStop):
+            parse_quote(429, {})
+
+    def test_package_does_not_open_env(self):
+        blob = "\n".join(path.read_text(encoding="utf-8") for path in PKG.glob("*.py"))
+        self.assertNotIn("load_dotenv", blob)
+        self.assertNotIn("environ", blob)
+
+
+if __name__ == "__main__":
+    unittest.main()

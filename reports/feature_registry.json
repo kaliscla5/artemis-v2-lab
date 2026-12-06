@@ -1,0 +1,45 @@
+{
+  "feature_set_version": "v2.3.0-lab",
+  "entry_features": [
+    "age_seconds",
+    "liquidity_usd",
+    "price_usd",
+    "m5_volume_usd",
+    "m5_buys",
+    "m5_sells",
+    "buy_sell_ratio",
+    "m5_change_pct",
+    "score",
+    "m1_volume_usd",
+    "lar",
+    "sell_share",
+    "paper_p"
+  ],
+  "hold_features": [
+    "sol_m_mark",
+    "sellable_frac",
+    "impact_pct",
+    "quote_status",
+    "quote_age_s",
+    "temp_fail_streak"
+  ],
+  "labels": [
+    "confirmed_pnl_usd",
+    "proxy_pnl_usd",
+    "theoretical_ret",
+    "executable_est_ret",
+    "unsellable",
+    "unknown_outcome"
+  ],
+  "y_windows_reused_not_holdout": [
+    "paper_antipump_pool_Y1_Y56",
+    "path_marks_120_180",
+    "live_fresh_closed_post_20261121",
+    "combo_v1_post_wired_at"
+  ],
+  "rules": {
+    "hold_features_never_entry_for_same_buy": true,
+    "theoretical_never_kind_executed": true,
+    "missing_explicit": true
+  }
+}

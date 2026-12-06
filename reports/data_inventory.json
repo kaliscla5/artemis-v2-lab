@@ -1,0 +1,61 @@
+{
+  "inventory_version": "v2.3.0",
+  "lab_root": "E:\\art\u00e9mis\\artemis-v2-lab",
+  "sources": [
+    {
+      "id": "obs_events_sample",
+      "path": "fixtures/data/snapshot/obs_events_sample.jsonl",
+      "exists": true,
+      "bytes": 410328,
+      "sha256": "b2788d491ae6abc91f27320df5edf8fef632c72cf3c9ca6c6eaf393956000409",
+      "mutable_bot_pc": false,
+      "cost": 0,
+      "api": false
+    },
+    {
+      "id": "jupiter_midhold_sample",
+      "path": "fixtures/data/snapshot/jupiter_midhold_sample.jsonl",
+      "exists": true,
+      "bytes": 180755,
+      "sha256": "b27c698adbc6e4710bb50fd0e2cfb8e4aba7bc76ecdec28a5890d0546cc1d9b9",
+      "mutable_bot_pc": false,
+      "cost": 0,
+      "api": false
+    },
+    {
+      "id": "demo_closed_snapshot",
+      "path": "fixtures/data/snapshot/demo_closed_snapshot.json",
+      "exists": true,
+      "bytes": 37858,
+      "sha256": "42072796cbd33c463f91aa0377116d2a759188ed179f960a2e5396fc5e0225f9",
+      "mutable_bot_pc": false,
+      "cost": 0,
+      "api": false
+    },
+    {
+      "id": "combo_meta",
+      "path": "fixtures/data/snapshot/ai_yield_combo_v1_meta.json",
+      "exists": true,
+      "bytes": 2683,
+      "sha256": "d587baeb11fa1764428bba25d37f8e5128103d62442e263fe0dc45b8ff0447e8",
+      "mutable_bot_pc": false,
+      "cost": 0,
+      "api": false
+    },
+    {
+      "id": "paper_scorer_meta",
+      "path": "fixtures/data/snapshot/paper_scorer_meta.json",
+      "exists": true,
+      "bytes": 875,
+      "sha256": "b9de3de2e2275b2fd22a4fa85e1307886e6b70c9a274a5cfa4e2dab241b0fe8c",
+      "mutable_bot_pc": false,
+      "cost": 0,
+      "api": false
+    }
+  ],
+  "live_bot_pc_reads": "snapshot_copy_only",
+  "notes": [
+    "Historical bot-pc logs are not mutated.",
+    "ISO-02 system isolation is NOT claimed resolved."
+  ]
+}

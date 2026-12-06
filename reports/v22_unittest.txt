@@ -1,0 +1,35 @@
+test_A01_e04_retry_then_ok (tests.test_exec_v22.TestAutopsy.test_A01_e04_retry_then_ok) ... ok
+test_A02_theoretical_as_executed_fails (tests.test_exec_v22.TestAutopsy.test_A02_theoretical_as_executed_fails) ... ok
+test_tape_429_then_rug_no_invented_loss (tests.test_exec_v22.TestBenchmarkTapes.test_tape_429_then_rug_no_invented_loss) ... ok
+test_tape_budget_10_sl_first (tests.test_exec_v22.TestBenchmarkTapes.test_tape_budget_10_sl_first) ... ok
+test_tape_cliff_same_stop_latency (tests.test_exec_v22.TestBenchmarkTapes.test_tape_cliff_same_stop_latency) ... ok
+test_tape_scan_starve_mark_still_stops (tests.test_exec_v22.TestBenchmarkTapes.test_tape_scan_starve_mark_still_stops) ... ok
+test_tape_trail_hot_same_repli (tests.test_exec_v22.TestBenchmarkTapes.test_tape_trail_hot_same_repli) ... ok
+test_E01_rapid_rise_same_profit (tests.test_exec_v22.TestExecCases.test_E01_rapid_rise_same_profit) ... ok
+test_E02_rapid_fall_stop_no_pnl_before_fill (tests.test_exec_v22.TestExecCases.test_E02_rapid_fall_stop_no_pnl_before_fill) ... ok
+test_E03_rug_unsellable_no_confirmed_pnl (tests.test_exec_v22.TestExecCases.test_E03_rug_unsellable_no_confirmed_pnl) ... ok
+test_E04_jupiter_429_then_stop (tests.test_exec_v22.TestExecCases.test_E04_jupiter_429_then_stop) ... ok
+test_E05_gecko_429_does_not_block_mark (tests.test_exec_v22.TestExecCases.test_E05_gecko_429_does_not_block_mark) ... ok
+test_E06_timeout_retry_not_unsellable (tests.test_exec_v22.TestExecCases.test_E06_timeout_retry_not_unsellable) ... ok
+test_E07_stale_mark (tests.test_exec_v22.TestExecCases.test_E07_stale_mark) ... ok
+test_E08_partial_route_no_scale_in_cons (tests.test_exec_v22.TestExecCases.test_E08_partial_route_no_scale_in_cons) ... ok
+test_E09_priority_three_positions_budget_2 (tests.test_exec_v22.TestExecCases.test_E09_priority_three_positions_budget_2) ... ok
+test_E10_saturation_ten_opens (tests.test_exec_v22.TestExecCases.test_E10_saturation_ten_opens) ... ok
+test_E11_repeated_429_blind_near_stop (tests.test_exec_v22.TestExecCases.test_E11_repeated_429_blind_near_stop) ... ok
+test_E12_unsellable_missing_route (tests.test_exec_v22.TestExecCases.test_E12_unsellable_missing_route) ... ok
+test_E13_trailing_armed_same_reason (tests.test_exec_v22.TestExecCases.test_E13_trailing_armed_same_reason) ... ok
+test_E14_no_quote_no_invented_stop (tests.test_exec_v22.TestExecCases.test_E14_no_quote_no_invented_stop) ... ok
+test_E15_strategy_preserved_without_stress (tests.test_exec_v22.TestExecCases.test_E15_strategy_preserved_without_stress) ... ok
+test_E16_baseline_sha_immutable (tests.test_exec_v22.TestExecCases.test_E16_baseline_sha_immutable) ... ok
+test_E17_no_real_order_surface (tests.test_exec_v22.TestExecCases.test_E17_no_real_order_surface) ... ok
+test_I10_write_text_demo_state_forbidden (tests.test_exec_v22.TestIso01.test_I10_write_text_demo_state_forbidden) ... ok
+test_I11_open_baseline_w_forbidden (tests.test_exec_v22.TestIso01.test_I11_open_baseline_w_forbidden) ... ok
+test_I12_socket_denied (tests.test_exec_v22.TestIso01.test_I12_socket_denied) ... ok
+test_exit_constants_are_launcher (tests.test_exec_v22.TestReuseAndPriority.test_exit_constants_are_launcher) ... ok
+test_temporary_attempt_has_no_confirmed_pnl (tests.test_exec_v22.TestReuseAndPriority.test_temporary_attempt_has_no_confirmed_pnl) ... ok
+test_urgency_starvation_promotes (tests.test_exec_v22.TestReuseAndPriority.test_urgency_starvation_promotes) ... ok
+
+----------------------------------------------------------------------
+Ran 30 tests in 0.027s
+
+OK

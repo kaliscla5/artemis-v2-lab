@@ -1,0 +1,37 @@
+{
+  "walk_forward": [
+    {
+      "train_end": 1795540741.6838152,
+      "val_end": 1795546437.1273274,
+      "leak": "LEAK_UNCHECKED"
+    },
+    {
+      "train_end": 1795552132.57084,
+      "val_end": 1795557828.0143523,
+      "leak": "LEAK_UNCHECKED"
+    }
+  ],
+  "cluster_bootstrap_sol_m": {
+    "mean": 0.8462810666666667,
+    "p05": 0.6096366666666667,
+    "p95": 1.0689133333333334,
+    "n_mints": 30.0
+  },
+  "abcd_smoke": {
+    "beats_A": false,
+    "beats_B": false,
+    "beats_C": false,
+    "all_three": false,
+    "metrics": {
+      "A": 0.0,
+      "B": 0.0,
+      "C": 0.0,
+      "D": -1.0
+    },
+    "edge_claim": false
+  },
+  "embargo_null_tag": "LEAK_UNCHECKED",
+  "y_windows_used": true,
+  "holdout_independent": false,
+  "edge_claim": false
+}

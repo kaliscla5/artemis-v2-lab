@@ -1,0 +1,23 @@
+{
+  "id": "tape_429_then_rug",
+  "ticks": 3,
+  "tick_sec": 1.0,
+  "budget": {"MARK": 8, "SCAN": 1, "OBS": 0},
+  "positions": [
+    {
+      "position_id": "rug",
+      "size_usd": 10,
+      "cost_lamports": 1000000000,
+      "balance": 1000,
+      "opened_at": 0,
+      "peak_multiple": 1.2
+    }
+  ],
+  "marks": {
+    "rug": [
+      {"tick": 0, "http_status": 429, "retry_after": 1, "reason": "too many requests"},
+      {"tick": 1, "http_status": 429, "retry_after": 1, "reason": "too many requests"},
+      {"tick": 2, "http_status": 400, "reason": "no route", "sellable_frac": 0}
+    ]
+  }
+}

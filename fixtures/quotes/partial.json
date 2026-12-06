@@ -1,0 +1,8 @@
+{
+  "out_lamports": 200000000,
+  "amount_quoted": 400,
+  "balance": 1000,
+  "quote_ts": 1000.0,
+  "sol_price_usd": 10.0,
+  "priceImpactPct": 0.1
+}
